@@ -1,0 +1,142 @@
+
+==============================================================================
+TASK 2: RDD CREATED
+==============================================================================
+RDD name          : studentRDD
+Number of records : 20
+Partitions        : 4
+
+==============================================================================
+TASK 3a: ALL STUDENT RECORDS
+==============================================================================
+ID    Name              Dept   Sem   Marks
+------------------------------------------
+101   Aarav Sharma      CSE    3      88.5
+102   Diya Patel        ECE    3      72.0
+103   Rohan Verma       ME     5      65.5
+104   Ananya Iyer       CSE    5      91.0
+105   Kabir Singh       AIDS   1      79.5
+106   Meera Nair        ECE    5      84.0
+107   Arjun Reddy       ME     3      58.0
+108   Ishita Gupta      AIDS   3      95.5
+109   Vihaan Joshi      CSE    1      69.0
+110   Saanvi Kulkarni   CIVIL  3      76.5
+111   Aditya Mehta      AIDS   1      82.0
+112   Priya Menon       CIVIL  5      61.5
+113   Krishna Das       ECE    1      74.5
+114   Neha Chauhan      CSE    3      77.0
+115   Rahul Bansal      ME     1      81.5
+116   Tanvi Rao         AIDS   5      89.0
+117   Siddharth Jain    CIVIL  1      55.0
+118   Pooja Mishra      ECE    3      92.5
+119   Yash Agarwal      CSE    5      70.5
+120   Riya Kapoor       AIDS   3      86.5
+
+==============================================================================
+TASK 3b: STUDENTS WITH MARKS > 75
+==============================================================================
+108   Ishita Gupta      AIDS     95.5
+118   Pooja Mishra      ECE      92.5
+104   Ananya Iyer       CSE      91.0
+116   Tanvi Rao         AIDS     89.0
+101   Aarav Sharma      CSE      88.5
+120   Riya Kapoor       AIDS     86.5
+106   Meera Nair        ECE      84.0
+111   Aditya Mehta      AIDS     82.0
+115   Rahul Bansal      ME       81.5
+105   Kabir Singh       AIDS     79.5
+114   Neha Chauhan      CSE      77.0
+110   Saanvi Kulkarni   CIVIL    76.5
+Count: 12 of 20 students
+
+==============================================================================
+TASK 3c: NUMBER OF STUDENTS PER DEPARTMENT
+==============================================================================
+AIDS   : 5
+CIVIL  : 3
+CSE    : 5
+ECE    : 4
+ME     : 3
+
+==============================================================================
+TASK 3d: AVERAGE MARKS
+==============================================================================
+Overall average marks : 77.48
+(cross-check with mean(): 77.48)
+
+Average marks per department:
+  AIDS   : 86.50
+  ECE    : 80.75
+  CSE    : 79.20
+  ME     : 68.33
+  CIVIL  : 64.33
+
+==============================================================================
+TASK 3e: STUDENT WITH THE HIGHEST MARKS
+==============================================================================
+Topper : Ishita Gupta (ID 108, AIDS, Sem 3) with 95.5 marks
+Top 3 (takeOrdered): 
+  Ishita Gupta - 95.5
+  Pooja Mishra - 92.5
+  Ananya Iyer - 91.0
+
+==============================================================================
+TASK 4: TRANSFORMATIONS vs ACTIONS
+==============================================================================
+Defining map() and filter() took 5.198 ms -> returned RDD objects, NO job ran
+  namesUpper type : MapPartitionsRDD
+  cseOnly type    : MapPartitionsRDD
+Calling take() and count() took 73.064 ms -> Spark jobs were submitted
+  take(3)  -> AARAV SHARMA, DIYA PATEL, ROHAN VERMA
+  count()  -> 5 CSE students
+
+Transformations used : map, filter, reduceByKey, mapValues, sortBy, sortByKey
+                       (lazy, return a NEW RDD, build lineage)
+Actions used         : collect, count, reduce, take, takeOrdered, mean, foreach
+                       (trigger a job, return a value to the driver)
+
+==============================================================================
+TASK 5: LAZY EVALUATION
+==============================================================================
+After defining 4 transformations + reduceByKey -> rows evaluated = 0
+(0 means Spark has not executed anything yet; it only recorded the lineage)
+After calling collect() (an action)       -> rows evaluated = 20
+Result (dept -> max marks for sem>=3 and marks>70):
+  AIDS -> 95.5
+  CIVIL -> 76.5
+  CSE -> 91.0
+  ECE -> 92.5
+
+==============================================================================
+TASK 6: RDD LINEAGE (toDebugString)
+==============================================================================
+Lineage of lazyPipelineRDD (indentation '+-' marks a shuffle / new stage):
+(4) lazyPipelineRDD ShuffledRDD[30] at reduceByKey at StudentAnalysis.scala:162 []
+ +-(4) MapPartitionsRDD[29] at filter at StudentAnalysis.scala:161 []
+    |  MapPartitionsRDD[28] at map at StudentAnalysis.scala:160 []
+    |  MapPartitionsRDD[27] at filter at StudentAnalysis.scala:159 []
+    |  MapPartitionsRDD[26] at map at StudentAnalysis.scala:158 []
+    |  studentRDD ParallelCollectionRDD[0] at parallelize at StudentAnalysis.scala:69 []
+
+Lineage of deptCountRDD:
+(4) deptCountRDD ShuffledRDD[8] at reduceByKey at StudentAnalysis.scala:101 []
+ +-(4) MapPartitionsRDD[7] at map at StudentAnalysis.scala:100 []
+    |  studentRDD ParallelCollectionRDD[0] at parallelize at StudentAnalysis.scala:69 []
+
+Reading the DAG: the narrow transformations (map, filter, map, filter) are pipelined
+into Stage 0 (ShuffleMapStage). reduceByKey needs all values for a key, so it causes a
+shuffle -> Stage 1 (ResultStage). Open the Spark UI -> Jobs -> 'DAG Visualization'
+to see the same two-stage graph.
+
+==============================================================================
+TASK 7: HOW THIS JOB IS DISTRIBUTED
+==============================================================================
+Master            : local[4]
+Default parallel. : 4
+studentRDD parts  : 4 -> 4 tasks per stage
+Records per partition:
+  partition 0 -> 101, 102, 103, 104, 105
+  partition 1 -> 106, 107, 108, 109, 110
+  partition 2 -> 111, 112, 113, 114, 115
+  partition 3 -> 116, 117, 118, 119, 120
+See README.md for the full driver/executor/task explanation.

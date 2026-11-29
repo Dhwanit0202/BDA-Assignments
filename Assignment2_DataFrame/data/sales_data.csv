@@ -1,0 +1,1201 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+T00001,Smart Watch,Electronics,Chennai,1,6814.02,2026-05-06
+T00002,Bluetooth Speaker,Electronics,Mumbai,1,3313.09,2026-10-07
+T00003,Microwave Oven,Home Appliances,Chennai,2,9969.92,2026-02-17
+T00004,Study Table,Furniture,Chennai,3,9183.63,2026-10-15
+T00005,Mixer Grinder,Home Appliances,Kolkata,2,3587.53,2026-10-29
+T00006,Laptop,Electronics,Kolkata,2,57179.53,2026-06-24
+T00007,Bluetooth Speaker,Electronics,Mumbai,2,3492.62,2026-06-22
+T00008,Headphones,Electronics,Kolkata,4,2298.36,2026-06-26
+T00009,Smartphone,Electronics,Mumbai,4,22159.4,2026-07-13
+T00010,Mixer Grinder,Home Appliances,Chennai,2,4050.35,2026-07-05
+T00011,Headphones,Electronics,Mumbai,1,2580.63,2026-05-29
+T00012,Study Table,Furniture,Hyderabad,1,8784.23,2026-08-21
+T00013,LED TV,Electronics,Mumbai,3,36900.06,2026-05-17
+T00014,Water Purifier,Home Appliances,Bengaluru,3,13546.3,2026-05-06
+T00015,Rice 5kg,Grocery,Chennai,13,429.3,2026-10-13
+T00016,Jeans,Clothing,Hyderabad,1,1702.46,2026-01-17
+T00017,Running Shoes,Footwear,Hyderabad,3,3835.6,2026-10-18
+T00018,,Furniture,Bengaluru,3,7498.85,2026-08-23
+T00019,Bookshelf,Furniture,Kolkata,1,5221.29,2026-10-15
+T00020,Microwave Oven,Home Appliances,Hyderabad,2,11875.21,2026-07-24
+T00021,Study Table,Furniture,Delhi,1,9017.15,2026-02-16
+T00022,Smart Watch,Electronics,,2,6665.68,2026-08-05
+T00023,Running Shoes,Footwear,Kolkata,4,4280.55,2026-08-28
+T00024,Mixer Grinder,Home Appliances,Kolkata,1,3937.02,2026-02-28
+T00025,Jeans,Clothing,Pune,-3,1725.66,2026-03-22
+T00026,Laptop,Electronics,Mumbai,3,60190.77,2026-04-02
+T00027,T-Shirt,Clothing,Delhi,4,558.34,2026-03-24
+T00028,Water Purifier,Home Appliances,Hyderabad,2,14466.96,2026-02-27
+T00029,T-Shirt,Clothing,Mumbai,4,546.95,2026-10-18
+T00030,Headphones,Electronics,Bengaluru,4,2658.01,2026-09-30
+T00031,Bluetooth Speaker,Electronics,Kolkata,4,3485.98,2026-03-26
+T00032,Tea 500g,Grocery,Chennai,20,256.0,2026-04-19
+T00033,T-Shirt,Clothing,Pune,7,659.42,2026-07-11
+T00034,Tea 500g,Grocery,Mumbai,15,240.29,2026-04-26
+T00035,Jeans,Clothing,Chennai,1,1831.79,2026-04-28
+T00036,Laptop,Electronics,Chennai,1,57286.25,2026-01-31
+T00037,Headphones,Electronics,Chennai,1,2679.82,2026-02-06
+T00038,Bookshelf,Furniture,Bengaluru,3,5483.96,2026-10-04
+T00039,Microwave Oven,Home Appliances,Faridabad,3,10939.88,2026-08-31
+T00040,Office Chair,Furniture,Hyderabad,1,6895.4,2026-08-09
+T00041,Sandals,Footwear,Mumbai,4,894.06,2026-01-28
+T00042,Smartphone,Electronics,Chennai,4,23004.14,2026-02-25
+T00043,Office Chair,Furniture,Faridabad,1,7554.43,2026-03-13
+T00044,LED TV,Electronics,Pune,3,37715.97,2026-02-08
+T00045,Mixer Grinder,Home Appliances,Delhi,1,3458.45,2026-10-04
+T00046,Headphones,Electronics,Pune,2,2333.16,2026-09-06
+T00047,Office Chair,Furniture,Faridabad,2,8103.66,2026-03-26
+T00048,Laptop,Electronics,Kolkata,4,52417.23,2026-08-21
+T00049,Sandals,Footwear,Bengaluru,-1,929.14,2026-09-07
+T00050,Office Chair,Furniture,Delhi,2,7076.55,2026-01-30
+T00051,Jeans,Clothing,Bengaluru,1,1638.05,2026-09-02
+T00052,Smartphone,Electronics,Mumbai,1,23545.91,2026-02-05
+T00053,Study Table,Furniture,Chennai,2,8315.8,2026-10-19
+T00054,Microwave Oven,Home Appliances,Faridabad,3,9987.43,2026-02-11
+T00055,Microwave Oven,Home Appliances,Chennai,3,11050.12,2026-05-14
+T00056,Jeans,Clothing,Kolkata,4,1715.62,2026-03-09
+T00057,Rice 5kg,Grocery,Delhi,11,488.61,2026-02-07
+T00058,Rice 5kg,Grocery,Mumbai,20,494.86,2026-02-21
+T00059,Mixer Grinder,Home Appliances,Hyderabad,1,3804.47,2026-03-09
+T00060,Headphones,Electronics,Pune,2,2434.76,2026-03-22
+T00061,Mixer Grinder,Home Appliances,Delhi,3,3649.91,2026-09-28
+T00062,Mixer Grinder,Home Appliances,Bengaluru,2,4128.13,2026-02-23
+T00063,Bookshelf,Furniture,Bengaluru,1,5928.68,2026-10-11
+T00064,Bookshelf,Furniture,Chennai,2,5615.31,2026-06-25
+T00065,Bookshelf,Furniture,Mumbai,3,5487.39,2026-01-27
+T00066,Sandals,Footwear,Bengaluru,3,817.94,2026-06-20
+T00067,Bookshelf,Furniture,Faridabad,1,5765.35,2026-10-10
+T00068,Mixer Grinder,Home Appliances,Delhi,1,3505.02,2026-03-18
+T00069,Jacket,Clothing,Kolkata,3,3450.85,2026-01-22
+T00070,Jacket,Clothing,Chennai,,3779.25,2026-04-18
+T00071,Smart Watch,Electronics,Bengaluru,3,6864.15,2026-07-28
+T00072,Study Table,Furniture,Faridabad,1,9857.17,2026-04-01
+T00073,Laptop,Electronics,Faridabad,2,57602.21,2026-06-20
+T00074,Study Table,Furniture,Faridabad,2,8386.56,2026-02-25
+T00075,Smartphone,Electronics,Hyderabad,4,20778.71,2026-08-24
+T00076,T-Shirt,Clothing,Faridabad,4,566.75,2026-04-09
+T00077,Jeans,Clothing,Hyderabad,5,1931.17,2026-05-23
+T00078,Tea 500g,Grocery,Hyderabad,13,269.33,2026-10-02
+T00079,Laptop,Electronics,Bengaluru,1,59147.42,2026-05-14
+T00080,Microwave Oven,Home Appliances,Hyderabad,2,9984.17,2026-08-11
+T00081,Jeans,Clothing,Mumbai,7,1838.24,2026-09-19
+T00082,Running Shoes,Footwear,Faridabad,5,3939.67,2026-01-23
+T00083,Laptop,Electronics,Hyderabad,2,53506.44,2026-02-05
+T00084,Water Purifier,Home Appliances,Kolkata,2,14973.82,2026-03-05
+T00085,Tea 500g,Grocery,Faridabad,10,268.68,2026-06-17
+T00086,T-Shirt,Clothing,Bengaluru,3,563.02,2026-07-14
+T00087,Water Purifier,Home Appliances,Delhi,3,13922.75,2026-10-08
+T00088,T-Shirt,Clothing,Hyderabad,5,565.22,2026-10-24
+T00089,Rice 5kg,Grocery,Pune,15,444.79,2026-04-20
+T00090,LED TV,Electronics,Mumbai,1,36356.78,2026-06-21
+T00091,Study Table,Furniture,Bengaluru,3,8658.76,2026-04-12
+T00092,Laptop,Electronics,Mumbai,1,52193.27,2026-09-01
+T00093,Rice 5kg,Grocery,Chennai,14,484.75,2026-10-22
+T00094,Running Shoes,Footwear,Delhi,4,4115.71,2026-03-17
+T00095,Smart Watch,Electronics,Pune,4,6134.49,2026-09-23
+T00096,Smartphone,Electronics,Pune,2,23836.87,2026-03-04
+T00097,Bluetooth Speaker,Electronics,Hyderabad,4,3307.25,2026-10-14
+T00098,Rice 5kg,Grocery,Faridabad,20,478.35,2026-09-16
+T00099,Mixer Grinder,Home Appliances,Pune,2,4101.88,2026-09-01
+T00100,Bookshelf,Furniture,Pune,1,5873.85,2026-05-22
+T00101,Study Table,Furniture,Chennai,2,8891.77,2026-05-27
+T00102,Bookshelf,Furniture,Mumbai,2,5301.68,2026-10-04
+T00103,Bluetooth Speaker,Electronics,Chennai,2,3028.01,2026-03-20
+T00104,Headphones,Electronics,Pune,4,2453.8,2026-10-05
+T00105,Sandals,Footwear,Faridabad,1,847.23,2026-08-04
+T00106,Microwave Oven,Home Appliances,Faridabad,3,9942.97,2026-10-22
+T00107,Cooking Oil 1L,Grocery,Faridabad,1,195.94,2026-06-02
+T00108,Sandals,Footwear,Chennai,5,944.55,2026-10-07
+T00109,Cooking Oil 1L,Grocery,Delhi,8,171.83,2026-09-06
+T00110,Running Shoes,Footwear,Bengaluru,3,4341.85,2026-07-27
+T00111,Rice 5kg,Grocery,Delhi,5,493.26,2026-10-01
+T00112,Running Shoes,Footwear,Mumbai,5,4254.09,2026-01-14
+T00113,Sandals,Footwear,Delhi,2,966.03,2026-04-04
+T00114,Bookshelf,Furniture,Hyderabad,2,5310.09,2026-08-21
+T00115,Jeans,Clothing,Kolkata,7,1720.17,2026-08-04
+T00116,Headphones,Electronics,Delhi,4,2259.69,2026-10-04
+T00117,Jacket,Clothing,Delhi,4,3605.1,2026-13-45
+T00118,Study Table,Furniture,Chennai,1,9610.61,2026-03-20
+T00119,Bluetooth Speaker,Electronics,Chennai,4,3308.45,2026-10-16
+T00120,Rice 5kg,Grocery,Mumbai,9,474.02,2026-03-27
+T00121,LED TV,Electronics,Kolkata,3,35021.55,2026-01-14
+T00122,Microwave Oven,Home Appliances,Faridabad,3,11897.66,2026-07-12
+T00123,Office Chair,Furniture,Mumbai,1,7638.15,2026-05-05
+T00124,T-Shirt,Clothing,Delhi,2,635.55,2026-10-17
+T00125,Jacket,Clothing,Hyderabad,7,3613.06,2026-02-05
+T00126,Laptop,Electronics,Faridabad,4,58545.64,2026-02-24
+T00127,Jacket,Clothing,Bengaluru,8,3645.12,2026-08-11
+T00128,Tea 500g,Grocery,Pune,9,266.03,2026-10-03
+T00129,Rice 5kg,Grocery,Kolkata,14,479.32,2026-10-31
+T00130,Jeans,Clothing,Kolkata,4,1919.06,2026-02-14
+T00131,Rice 5kg,Grocery,Faridabad,8,472.54,2026-10-19
+T00132,Jeans,Clothing,Bengaluru,1,1797.95,2026-06-16
+T00133,Cooking Oil 1L,Grocery,Hyderabad,7,174.77,2026-05-13
+T00134,Bookshelf,Furniture,Delhi,3,5721.3,2026-05-22
+T00135,Tea 500g,Grocery,Pune,7,238.45,2026-07-28
+T00136,Mixer Grinder,Home Appliances,Pune,1,3944.86,2026-09-09
+T00137,Laptop,Electronics,Chennai,1,52736.59,2026-07-27
+T00138,T-Shirt,Clothing,Hyderabad,6,596.79,2026-09-29
+T00139,Sandals,Footwear,Kolkata,5,869.54,2026-08-21
+T00140,T-Shirt,Clothing,Hyderabad,,567.66,2026-04-09
+T00141,Smart Watch,Electronics,Kolkata,2,6099.0,2026-09-05
+T00142,Microwave Oven,Home Appliances,Chennai,3,11212.94,2026-02-21
+T00143,T-Shirt,Clothing,Delhi,4,583.31,2026-06-04
+T00144,Mixer Grinder,Home Appliances,Kolkata,1,3628.48,2026-01-28
+T00145,Bluetooth Speaker,Electronics,Kolkata,4,2945.66,2026-01-07
+T00146,Cooking Oil 1L,Grocery,Delhi,16,177.86,2026-04-05
+T00147,Bookshelf,Furniture,Faridabad,2,5075.5,2026-02-03
+T00148,Cooking Oil 1L,Grocery,Bengaluru,3,182.77,2026-01-28
+T00149,Bluetooth Speaker,Electronics,Mumbai,3,2934.52,2026-05-08
+T00150,Mixer Grinder,Home Appliances,Faridabad,2,3880.8,2026-04-26
+T00151,Rice 5kg,Grocery,Faridabad,15,431.76,2026-10-29
+T00152,T-Shirt,Clothing,Chennai,1,613.16,2026-02-20
+T00153,Office Chair,Furniture,Chennai,2,7740.64,2026-03-22
+T00154,LED TV,Electronics,Pune,1,35389.65,2026-07-29
+T00155,Water Purifier,Home Appliances,Kolkata,2,13894.65,2026-04-29
+T00156,T-Shirt,Clothing,Kolkata,8,548.54,2026-04-30
+T00157,Microwave Oven,Home Appliances,Faridabad,3,11668.59,2026-04-12
+T00158,Smart Watch,Electronics,Bengaluru,2,6691.93,2026-05-17
+T00159,Headphones,Electronics,Kolkata,1,2332.96,2026-06-07
+T00160,Rice 5kg,Grocery,Faridabad,4,447.18,2026-06-05
+T00161,Bookshelf,Furniture,Mumbai,3,5543.98,2026-08-13
+T00162,Water Purifier,Home Appliances,Kolkata,1,15629.33,2026-06-15
+T00163,Laptop,Electronics,Delhi,1,52018.17,2026-10-22
+T00164,Bookshelf,Furniture,Pune,3,4994.25,2026-03-31
+T00165,Tea 500g,Grocery,Faridabad,15,281.64,2026-04-03
+T00166,Cooking Oil 1L,Grocery,Hyderabad,3,178.92,2026-07-29
+T00167,Jeans,Clothing,Faridabad,2,1928.78,2026-06-18
+T00168,Cooking Oil 1L,Grocery,Delhi,10,185.85,2026-07-25
+T00169,Rice 5kg,Grocery,Mumbai,3,433.31,2026-06-15
+T00170,Running Shoes,Footwear,Pune,5,4472.94,2026-01-01
+T00171,Sandals,Footwear,Pune,1,843.76,2026-07-05
+T00172,Rice 5kg,Grocery,Bengaluru,2,423.32,2026-10-09
+T00173,T-Shirt,Clothing,Mumbai,8,645.7,2026-09-06
+T00174,Laptop,Electronics,Delhi,2,57307.61,2026-06-09
+T00175,Mixer Grinder,Home Appliances,Pune,2,3490.84,2026-02-28
+T00176,Smart Watch,Electronics,Kolkata,2,6497.89,2026-05-30
+T00177,Sandals,Footwear,Pune,4,986.44,2026-05-05
+T00178,Mixer Grinder,Home Appliances,Bengaluru,1,3711.53,2026-09-18
+T00179,Headphones,Electronics,Hyderabad,3,2636.34,2026-08-01
+T00180,Tea 500g,Grocery,Kolkata,9,276.67,2026-05-25
+T00181,Microwave Oven,Home Appliances,Bengaluru,3,12097.59,2026-09-08
+T00182,Rice 5kg,Grocery,Faridabad,18,448.59,2026-06-20
+T00183,Rice 5kg,Grocery,Faridabad,11,483.26,2026-05-03
+T00184,Study Table,Furniture,Faridabad,2,8178.57,2026-08-31
+T00185,Running Shoes,Footwear,Bengaluru,2,4196.08,2026-01-19
+T00186,Tea 500g,Grocery,Pune,19,251.26,2026-02-21
+T00187,Smart Watch,Electronics,Faridabad,4,5869.95,2026-03-15
+T00188,Bluetooth Speaker,Electronics,Hyderabad,1,3180.47,2026-05-16
+T00189,Water Purifier,Home Appliances,Hyderabad,3,,2026-02-11
+T00190,Mixer Grinder,Home Appliances,Delhi,2,4145.15,2026-09-07
+T00191,Water Purifier,Home Appliances,Chennai,1,13730.83,2026-05-28
+T00192,Headphones,Electronics,Pune,4,2739.17,2026-02-21
+T00193,LED TV,Electronics,Hyderabad,3,41066.02,2026-01-24
+T00194,Smartphone,Electronics,Bengaluru,3,21377.24,2026-08-09
+T00195,Study Table,Furniture,Bengaluru,3,8841.69,2026-04-03
+T00196,LED TV,Electronics,Chennai,1,38832.14,2026-07-15
+T00197,Cooking Oil 1L,Grocery,Kolkata,19,167.15,2026-08-25
+T00198,Rice 5kg,Grocery,Kolkata,9,465.02,2026-08-27
+T00199,Mixer Grinder,Home Appliances,Kolkata,1,3476.14,2026-06-26
+T00200,Sandals,Footwear,Chennai,3,892.23,2026-06-04
+T00201,Running Shoes,Footwear,Hyderabad,4,3869.59,2026-13-45
+T00202,Microwave Oven,Home Appliances,,2,12083.92,2026-06-01
+T00203,Running Shoes,Footwear,Pune,3,3786.8,2026-01-26
+T00204,T-Shirt,Clothing,Chennai,4,612.85,2026-06-30
+T00205,Office Chair,Furniture,Mumbai,3,7125.94,2026-03-12
+T00206,Smartphone,Electronics,Hyderabad,3,23269.89,2026-01-18
+T00207,Bluetooth Speaker,Electronics,Faridabad,1,3462.16,2026-06-17
+T00208,LED TV,Electronics,Hyderabad,2,35204.41,2026-10-04
+T00209,Tea 500g,Grocery,Kolkata,17,281.5,2026-03-26
+T00210,Cooking Oil 1L,Grocery,Mumbai,10,188.88,2026-06-23
+T00211,Rice 5kg,Grocery,Faridabad,3,417.67,2026-04-26
+T00212,Mixer Grinder,Home Appliances,Delhi,2,3488.63,2026-07-22
+T00213,,Furniture,Kolkata,3,5085.95,2026-07-08
+T00214,Microwave Oven,Home Appliances,Mumbai,2,11709.32,2026-07-10
+T00215,Study Table,Furniture,Hyderabad,2,8145.04,2026-10-15
+T00216,Water Purifier,Home Appliances,Kolkata,1,14928.19,2026-08-26
+T00217,Sandals,Footwear,Kolkata,1,835.16,2026-01-20
+T00218,Cooking Oil 1L,Grocery,Bengaluru,4,165.5,2026-10-03
+T00219,Running Shoes,Footwear,Faridabad,4,4091.65,2026-10-04
+T00220,Microwave Oven,Home Appliances,Mumbai,3,11498.52,2026-08-01
+T00221,Cooking Oil 1L,Grocery,Delhi,20,176.69,2026-05-24
+T00222,Jacket,Clothing,Hyderabad,4,3460.37,2026-05-01
+T00223,Smart Watch,Electronics,Delhi,3,6557.81,2026-07-03
+T00224,Running Shoes,Footwear,Pune,3,3939.44,2026-03-04
+T00225,Headphones,Electronics,Delhi,2,2570.85,2026-01-11
+T00226,Jeans,Clothing,Chennai,4,1975.98,2026-10-17
+T00227,Headphones,Electronics,Hyderabad,2,2543.19,2026-04-30
+T00228,Bluetooth Speaker,Electronics,Bengaluru,1,3057.46,2026-03-16
+T00229,Mixer Grinder,Home Appliances,Delhi,2,4026.87,2026-02-26
+T00230,Bluetooth Speaker,Electronics,Hyderabad,1,3109.28,2026-05-02
+T00231,Laptop,Electronics,Faridabad,2,52419.04,2026-03-06
+T00232,Tea 500g,Grocery,Pune,4,272.77,2026-09-01
+T00233,Jacket,Clothing,Delhi,2,3466.4,2026-04-24
+T00234,Tea 500g,Grocery,Delhi,10,257.82,2026-01-16
+T00235,Cooking Oil 1L,Grocery,Pune,13,177.35,2026-02-25
+T00236,Rice 5kg,Grocery,Bengaluru,3,485.93,2026-06-14
+T00237,Headphones,Electronics,Hyderabad,2,2387.51,2026-10-27
+T00238,Running Shoes,Footwear,Faridabad,5,4225.67,2026-08-21
+T00239,Smart Watch,Electronics,Chennai,1,6958.63,2026-10-10
+T00240,Sandals,Footwear,Hyderabad,4,969.86,2026-07-31
+T00241,Rice 5kg,Grocery,Hyderabad,13,442.44,2026-02-18
+T00242,Sandals,Footwear,Bengaluru,3,929.72,2026-07-11
+T00243,Cooking Oil 1L,Grocery,Mumbai,3,165.28,2026-02-13
+T00244,Sandals,Footwear,Bengaluru,1,944.03,2026-07-10
+T00245,Mixer Grinder,Home Appliances,Hyderabad,1,3865.71,2026-10-15
+T00246,Smart Watch,Electronics,Delhi,4,6309.68,2026-08-05
+T00247,T-Shirt,Clothing,Chennai,5,582.2,2026-10-23
+T00248,Bluetooth Speaker,Electronics,Hyderabad,4,3023.52,2026-02-25
+T00249,Mixer Grinder,Home Appliances,Chennai,2,3507.31,2026-05-23
+T00250,Sandals,Footwear,Delhi,5,985.42,2026-10-13
+T00251,Water Purifier,Home Appliances,Delhi,3,15455.44,2026-05-17
+T00252,LED TV,Electronics,Hyderabad,3,39540.51,2026-06-08
+T00253,Jacket,Clothing,Faridabad,1,3276.98,2026-03-15
+T00254,Headphones,Electronics,Mumbai,2,2620.48,2026-01-16
+T00255,Tea 500g,Grocery,Hyderabad,7,253.56,2026-08-21
+T00256,LED TV,Electronics,Mumbai,3,36568.44,2026-06-16
+T00257,Smartphone,Electronics,Mumbai,2,20492.6,2026-01-26
+T00258,Bookshelf,Furniture,Pune,2,5678.13,2026-09-06
+T00259,Sandals,Footwear,Mumbai,3,848.8,2026-09-20
+T00260,Jacket,Clothing,Pune,7,3227.62,2026-10-31
+T00261,Tea 500g,Grocery,Delhi,10,236.36,2026-07-22
+T00262,Laptop,Electronics,Bengaluru,2,52815.61,2026-04-19
+T00263,Bookshelf,Furniture,Pune,2,5310.93,2026-01-04
+T00264,Sandals,Footwear,Chennai,2,833.25,2026-09-30
+T00265,Tea 500g,Grocery,Mumbai,18,277.33,2026-07-01
+T00266,Running Shoes,Footwear,Mumbai,1,4146.42,2026-08-24
+T00267,Jeans,Clothing,Kolkata,7,1826.42,2026-08-02
+T00268,Smart Watch,Electronics,Bengaluru,4,5877.11,2026-06-16
+T00269,Water Purifier,Home Appliances,Mumbai,2,15462.88,2026-07-05
+T00270,Sandals,Footwear,Faridabad,1,853.8,2026-10-29
+T00271,Tea 500g,Grocery,Hyderabad,3,254.58,2026-06-08
+T00272,Study Table,Furniture,Mumbai,2,9502.41,2026-02-09
+T00273,Tea 500g,Grocery,Hyderabad,17,244.08,2026-06-28
+T00274,Bluetooth Speaker,Electronics,Chennai,2,2945.79,2026-05-12
+T00275,LED TV,Electronics,Bengaluru,2,39977.64,2026-02-08
+T00276,Cooking Oil 1L,Grocery,Pune,15,189.16,2026-10-24
+T00277,Microwave Oven,Home Appliances,Hyderabad,3,11297.66,2026-06-15
+T00278,Bluetooth Speaker,Electronics,Kolkata,4,2923.7,2026-08-15
+T00279,Bookshelf,Furniture,Mumbai,3,5011.79,2026-09-17
+T00280,T-Shirt,Clothing,Hyderabad,8,594.23,2026-01-30
+T00281,T-Shirt,Clothing,Faridabad,2,617.36,2026-02-16
+T00282,Rice 5kg,Grocery,Pune,19,454.89,2026-01-22
+T00283,Microwave Oven,Home Appliances,Bengaluru,3,10314.13,2026-09-01
+T00284,Smartphone,Electronics,Mumbai,4,20255.41,2026-06-25
+T00285,Tea 500g,Grocery,Pune,6,236.04,2026-08-13
+T00286,Tea 500g,Grocery,Hyderabad,17,265.71,2026-07-06
+T00287,T-Shirt,Clothing,Delhi,7,589.05,2026-06-23
+T00288,Jeans,Clothing,Faridabad,2,1738.69,2026-10-13
+T00289,T-Shirt,Clothing,Hyderabad,5,626.85,2026-03-18
+T00290,Headphones,Electronics,Faridabad,2,2708.37,2026-06-08
+T00291,Bluetooth Speaker,Electronics,Hyderabad,1,3078.13,2026-07-12
+T00292,Bluetooth Speaker,Electronics,Hyderabad,1,3293.46,2026-08-05
+T00293,Laptop,Electronics,Hyderabad,3,52897.53,2026-04-20
+T00294,Cooking Oil 1L,Grocery,Bengaluru,7,170.16,2026-03-12
+T00295,Headphones,Electronics,Delhi,3,2672.21,2026-02-21
+T00296,Jeans,Clothing,Bengaluru,3,1835.01,2026-03-20
+T00297,LED TV,Electronics,Faridabad,2,39680.99,2026-01-23
+T00298,Jacket,Clothing,Pune,4,3828.71,2026-05-26
+T00299,Study Table,Furniture,Chennai,3,8530.5,2026-08-29
+T00300,Jacket,Clothing,Faridabad,8,3473.18,2026-05-25
+T00301,Tea 500g,Grocery,Chennai,17,255.77,2026-03-24
+T00302,Water Purifier,Home Appliances,Pune,1,15581.71,2026-01-27
+T00303,Jacket,Clothing,Mumbai,2,3647.98,2026-09-22
+T00304,T-Shirt,Clothing,Pune,2,631.57,2026-05-20
+T00305,Tea 500g,Grocery,Chennai,5,277.21,2026-02-16
+T00306,Rice 5kg,Grocery,Delhi,12,488.74,2026-08-01
+T00307,Running Shoes,Footwear,Mumbai,5,4094.13,2026-07-17
+T00308,Jacket,Clothing,Hyderabad,4,3169.73,2026-02-20
+T00309,Bluetooth Speaker,Electronics,Bengaluru,2,2904.51,2026-08-30
+T00310,Cooking Oil 1L,Grocery,Delhi,15,184.15,2026-02-10
+T00311,Bookshelf,Furniture,Faridabad,1,5868.46,2026-10-08
+T00312,Smart Watch,Electronics,Delhi,3,6158.93,2026-03-04
+T00313,Study Table,Furniture,Mumbai,2,9250.11,2026-08-23
+T00314,Smart Watch,Electronics,Chennai,4,6625.76,2026-01-09
+T00315,Bluetooth Speaker,Electronics,Chennai,3,3154.71,2026-06-30
+T00316,Microwave Oven,Home Appliances,Hyderabad,2,10312.09,2026-02-13
+T00317,Headphones,Electronics,Delhi,1,2445.23,2026-08-29
+T00318,Running Shoes,Footwear,Hyderabad,3,3993.07,2026-01-09
+T00319,Headphones,Electronics,Hyderabad,3,2370.56,2026-02-23
+T00320,Bluetooth Speaker,Electronics,Bengaluru,1,3105.47,2026-06-23
+T00321,Rice 5kg,Grocery,Mumbai,16,461.86,2026-03-11
+T00322,Rice 5kg,Grocery,Chennai,2,431.41,2026-01-23
+T00323,Smartphone,Electronics,Faridabad,3,23906.83,2026-09-21
+T00324,Mixer Grinder,Home Appliances,Kolkata,2,3612.52,2026-04-08
+T00325,Jacket,Clothing,Kolkata,1,3756.06,2026-06-19
+T00326,Smart Watch,Electronics,Pune,3,6418.04,2026-07-24
+T00327,Running Shoes,Footwear,Pune,3,4597.93,2026-09-12
+T00328,Jacket,Clothing,Mumbai,5,3710.8,2026-08-06
+T00329,Sandals,Footwear,Kolkata,5,989.12,2026-04-03
+T00330,Jeans,Clothing,Kolkata,2,1648.82,2026-06-01
+T00331,Rice 5kg,Grocery,Pune,20,469.59,2026-03-27
+T00332,Jacket,Clothing,Faridabad,8,3179.65,2026-06-30
+T00333,Bookshelf,Furniture,Mumbai,3,6028.03,2026-01-30
+T00334,Running Shoes,Footwear,Delhi,3,4210.99,2026-03-23
+T00335,Bluetooth Speaker,Electronics,Chennai,4,2902.27,2026-02-04
+T00336,Jacket,Clothing,Delhi,6,3418.0,2026-10-18
+T00337,Water Purifier,Home Appliances,Hyderabad,1,15019.28,2026-07-09
+T00338,Rice 5kg,Grocery,Hyderabad,3,456.65,2026-09-29
+T00339,Running Shoes,Footwear,Mumbai,3,4325.63,2026-05-08
+T00340,Laptop,Electronics,Mumbai,2,54989.48,2026-07-18
+T00341,Bookshelf,Furniture,Kolkata,2,5724.44,2026-04-20
+T00342,Cooking Oil 1L,Grocery,Pune,7,166.41,2026-02-07
+T00343,LED TV,Electronics,Hyderabad,4,41779.19,2026-06-13
+T00344,Headphones,Electronics,Bengaluru,3,2695.67,2026-03-22
+T00345,Jacket,Clothing,Bengaluru,4,3234.95,2026-04-13
+T00346,Study Table,Furniture,Hyderabad,2,8147.31,2026-10-11
+T00347,Rice 5kg,Grocery,Mumbai,18,416.68,2026-02-14
+T00348,T-Shirt,Clothing,Faridabad,7,659.95,2026-09-03
+T00349,Sandals,Footwear,Mumbai,5,823.28,2026-06-12
+T00350,Rice 5kg,Grocery,Bengaluru,15,466.21,2026-06-26
+T00351,Mixer Grinder,Home Appliances,Faridabad,3,3866.72,2026-03-08
+T00352,Tea 500g,Grocery,Bengaluru,2,277.23,2026-09-23
+T00353,T-Shirt,Clothing,Hyderabad,3,559.44,2026-04-26
+T00354,Tea 500g,Grocery,Chennai,10,277.99,2026-05-09
+T00355,Mixer Grinder,Home Appliances,Mumbai,2,3515.13,2026-06-05
+T00356,Tea 500g,Grocery,Bengaluru,6,264.77,2026-10-25
+T00357,LED TV,Electronics,Delhi,3,40603.23,2026-10-16
+T00358,Laptop,Electronics,Kolkata,1,50000.08,2026-10-23
+T00359,Office Chair,Furniture,Pune,3,7374.88,2026-01-16
+T00360,Mixer Grinder,Home Appliances,Pune,2,3907.85,2026-06-04
+T00361,Study Table,Furniture,Mumbai,3,8830.97,2026-08-21
+T00362,Smartphone,Electronics,Pune,2,21734.26,2026-09-05
+T00363,Office Chair,Furniture,Hyderabad,2,7659.99,2026-06-10
+T00364,Jacket,Clothing,Mumbai,7,3241.54,2026-07-09
+T00365,Jeans,Clothing,Pune,4,1787.93,2026-05-17
+T00366,Study Table,Furniture,Faridabad,1,8274.26,2026-05-29
+T00367,Water Purifier,Home Appliances,Hyderabad,2,13769.98,2026-03-23
+T00368,Microwave Oven,Home Appliances,Pune,3,10587.97,2026-03-23
+T00369,Tea 500g,Grocery,Pune,-1,259.94,2026-06-07
+T00370,Laptop,Electronics,Pune,1,59897.56,2026-09-16
+T00371,Study Table,Furniture,Delhi,1,9150.02,2026-01-25
+T00372,T-Shirt,Clothing,Kolkata,8,611.7,2026-08-29
+T00373,Mixer Grinder,Home Appliances,Bengaluru,1,4063.85,2026-08-09
+T00374,Bookshelf,Furniture,Hyderabad,3,5352.36,2026-07-26
+T00375,Smartphone,Electronics,Chennai,4,20025.09,2026-10-15
+T00376,Jacket,Clothing,Pune,5,3201.47,2026-09-16
+T00377,Mixer Grinder,Home Appliances,Bengaluru,2,4047.24,2026-03-02
+T00378,Smart Watch,Electronics,Hyderabad,4,6335.16,2026-06-23
+T00379,Bluetooth Speaker,Electronics,Delhi,2,3265.58,2026-07-25
+T00380,Smartphone,Electronics,Pune,1,20402.96,2026-06-20
+T00381,Tea 500g,Grocery,Bengaluru,15,241.74,2026-09-21
+T00382,Jeans,Clothing,Hyderabad,6,1678.5,2026-06-03
+T00383,Tea 500g,Grocery,Kolkata,17,261.68,2026-10-16
+T00384,Cooking Oil 1L,Grocery,Faridabad,1,175.26,2026-02-26
+T00385,Microwave Oven,Home Appliances,Pune,2,11652.86,2026-01-14
+T00386,Bookshelf,Furniture,Chennai,3,5811.19,2026-10-24
+T00387,Smartphone,Electronics,Bengaluru,4,20550.25,2026-07-14
+T00388,Study Table,Furniture,Chennai,1,9130.63,2026-02-26
+T00389,Laptop,Electronics,Faridabad,4,52950.62,2026-03-19
+T00390,Office Chair,Furniture,Delhi,2,7502.73,2026-08-30
+T00391,Bluetooth Speaker,Electronics,Faridabad,2,3238.97,2026-09-02
+T00392,Jeans,Clothing,Hyderabad,3,1785.48,2026-09-30
+T00393,Mixer Grinder,Home Appliances,Pune,2,3933.66,2026-05-16
+T00394,Office Chair,Furniture,Chennai,1,7168.51,2026-06-02
+T00395,T-Shirt,Clothing,Hyderabad,5,624.59,2026-09-08
+T00396,,Grocery,Kolkata,12,182.18,2026-05-21
+T00397,Smart Watch,Electronics,Hyderabad,4,7014.49,2026-07-22
+T00398,Bluetooth Speaker,Electronics,Hyderabad,3,2906.92,2026-02-10
+T00399,Rice 5kg,Grocery,Chennai,9,472.26,2026-04-20
+T00400,Mixer Grinder,Home Appliances,,2,4129.1,2026-05-20
+T00401,Smart Watch,Electronics,Chennai,2,6165.2,2026-09-29
+T00402,Study Table,Furniture,Pune,1,8280.36,2026-06-19
+T00403,Smart Watch,Electronics,Bengaluru,2,5856.74,2026-10-09
+T00404,Sandals,Footwear,Kolkata,4,895.94,2026-04-13
+T00405,Jeans,Clothing,Chennai,5,1852.52,2026-02-15
+T00406,Mixer Grinder,Home Appliances,Bengaluru,3,3969.57,2026-01-20
+T00407,Sandals,Footwear,Faridabad,2,978.11,2026-01-19
+T00408,Cooking Oil 1L,Grocery,Delhi,6,195.72,2026-05-29
+T00409,Laptop,Electronics,Hyderabad,3,55747.58,2026-02-24
+T00410,T-Shirt,Clothing,Pune,8,658.69,2026-10-06
+T00411,Bluetooth Speaker,Electronics,Hyderabad,4,3054.62,2026-02-27
+T00412,LED TV,Electronics,Delhi,4,39126.97,2026-04-06
+T00413,Jeans,Clothing,Bengaluru,5,1824.4,2026-04-09
+T00414,Water Purifier,Home Appliances,Hyderabad,3,15651.42,2026-08-07
+T00415,Headphones,Electronics,Bengaluru,4,2584.63,2026-04-05
+T00416,Cooking Oil 1L,Grocery,Kolkata,11,195.69,2026-01-04
+T00417,Running Shoes,Footwear,Hyderabad,2,4155.26,2026-05-17
+T00418,T-Shirt,Clothing,Chennai,1,571.39,2026-07-04
+T00419,Smartphone,Electronics,Faridabad,1,21847.74,2026-03-23
+T00420,Tea 500g,Grocery,Hyderabad,10,269.9,2026-06-01
+T00421,Water Purifier,Home Appliances,Pune,1,13685.47,2026-03-10
+T00422,Bluetooth Speaker,Electronics,Faridabad,4,3358.55,2026-07-11
+T00423,Mixer Grinder,Home Appliances,Chennai,2,3995.59,2026-04-22
+T00424,Water Purifier,Home Appliances,Hyderabad,1,14573.97,2026-09-28
+T00425,Headphones,Electronics,Chennai,1,2280.88,2026-10-08
+T00426,Microwave Oven,Home Appliances,Pune,3,10229.68,2026-06-17
+T00427,Smart Watch,Electronics,Mumbai,2,6781.99,2026-09-08
+T00428,Tea 500g,Grocery,Bengaluru,15,276.05,2026-08-21
+T00429,Tea 500g,Grocery,Pune,14,257.75,2026-01-30
+T00430,T-Shirt,Clothing,Chennai,1,587.51,2026-01-02
+T00431,Microwave Oven,Home Appliances,Mumbai,1,9999.64,2026-06-26
+T00432,Mixer Grinder,Home Appliances,Pune,1,4130.28,2026-02-05
+T00433,Smartphone,Electronics,Faridabad,3,21599.01,2026-03-11
+T00434,Jacket,Clothing,Faridabad,7,3463.98,2026-07-13
+T00435,Headphones,Electronics,Mumbai,2,2576.77,2026-06-28
+T00436,LED TV,Electronics,Delhi,4,38219.2,2026-04-25
+T00437,Laptop,Electronics,Faridabad,3,54593.04,2026-10-06
+T00438,Mixer Grinder,Home Appliances,Pune,2,4045.75,2026-05-07
+T00439,Jacket,Clothing,Delhi,3,3342.95,2026-02-27
+T00440,Sandals,Footwear,Chennai,5,947.89,2026-01-09
+T00441,Office Chair,Furniture,Pune,1,6901.35,2026-01-18
+T00442,Water Purifier,Home Appliances,Chennai,3,15089.53,2026-01-25
+T00443,Smartphone,Electronics,Chennai,4,21731.44,2026-10-04
+T00444,Smartphone,Electronics,Chennai,2,22017.14,2026-05-29
+T00445,Microwave Oven,Home Appliances,,2,11170.44,2026-06-14
+T00446,T-Shirt,Clothing,Chennai,3,658.28,2026-09-24
+T00447,Sandals,Footwear,Bengaluru,3,859.53,2026-10-13
+T00448,Sandals,Footwear,Faridabad,5,899.21,2026-06-26
+T00449,Tea 500g,Grocery,Bengaluru,11,270.21,2026-07-29
+T00450,T-Shirt,Clothing,Pune,7,,2026-10-03
+T00451,Study Table,Furniture,Pune,1,8641.33,2026-03-15
+T00452,Smartphone,Electronics,Bengaluru,4,24058.26,2026-10-13
+T00453,Running Shoes,Footwear,Mumbai,2,3994.2,2026-06-19
+T00454,Rice 5kg,Grocery,Delhi,12,413.32,2026-04-08
+T00455,Bookshelf,Furniture,Mumbai,2,5691.04,2026-01-21
+T00456,Office Chair,Furniture,Chennai,3,7836.46,2026-10-14
+T00457,Cooking Oil 1L,Grocery,Kolkata,7,193.3,2026-06-20
+T00458,Laptop,Electronics,Pune,2,59808.76,2026-03-02
+T00459,Study Table,Furniture,Faridabad,3,9187.92,2026-04-15
+T00460,Study Table,Furniture,Faridabad,3,8678.91,2026-05-25
+T00461,Rice 5kg,Grocery,Kolkata,18,463.38,2026-06-07
+T00462,Jacket,Clothing,Hyderabad,8,3476.2,2026-08-29
+T00463,Office Chair,Furniture,Chennai,2,7219.38,2026-01-24
+T00464,Bluetooth Speaker,Electronics,Faridabad,1,3046.9,2026-10-27
+T00465,T-Shirt,Clothing,Faridabad,3,563.54,2026-04-28
+T00466,Microwave Oven,Home Appliances,Kolkata,1,10998.46,2026-06-22
+T00467,Cooking Oil 1L,Grocery,Bengaluru,16,178.59,2026-06-30
+T00468,Bluetooth Speaker,Electronics,Delhi,4,2997.79,2026-10-05
+T00469,Tea 500g,Grocery,Delhi,2,277.63,2026-02-08
+T00470,Laptop,Electronics,Mumbai,4,51012.41,2026-04-29
+T00471,Bluetooth Speaker,Electronics,Hyderabad,1,3019.98,2026-08-22
+T00472,Smartphone,Electronics,Delhi,4,22700.85,2026-01-09
+T00473,Mixer Grinder,Home Appliances,Kolkata,3,3732.62,2026-01-09
+T00474,Mixer Grinder,Home Appliances,Bengaluru,2,3433.03,2026-08-09
+T00475,Smart Watch,Electronics,Chennai,1,6531.7,2026-05-04
+T00476,Water Purifier,Home Appliances,Kolkata,3,13782.01,2026-07-01
+T00477,Running Shoes,Footwear,Pune,1,4093.36,2026-07-27
+T00478,Microwave Oven,Home Appliances,Kolkata,1,12078.51,2026-04-26
+T00479,Headphones,Electronics,Faridabad,1,2296.75,2026-07-14
+T00480,Mixer Grinder,Home Appliances,Bengaluru,2,3462.65,2026-01-05
+T00481,Headphones,Electronics,Mumbai,4,2672.66,2026-06-19
+T00482,Tea 500g,Grocery,Pune,2,245.95,2026-10-18
+T00483,Bookshelf,Furniture,Delhi,1,5966.58,2026-05-24
+T00484,LED TV,Electronics,Bengaluru,3,34319.0,2026-04-17
+T00485,Running Shoes,Footwear,Chennai,1,4031.39,2026-10-16
+T00486,Microwave Oven,Home Appliances,Hyderabad,2,11389.48,2026-10-04
+T00487,Running Shoes,Footwear,Hyderabad,2,4444.02,2026-02-10
+T00488,Smartphone,Electronics,Hyderabad,1,21723.19,2026-02-08
+T00489,Water Purifier,Home Appliances,Hyderabad,3,15819.09,2026-07-23
+T00490,Laptop,Electronics,Pune,3,58119.03,2026-08-19
+T00491,Study Table,Furniture,Faridabad,2,9095.47,2026-07-12
+T00492,LED TV,Electronics,Chennai,4,34851.28,2026-06-01
+T00493,Headphones,Electronics,Bengaluru,1,2383.99,2026-07-14
+T00494,Running Shoes,Footwear,Delhi,3,4082.99,2026-02-16
+T00495,T-Shirt,Clothing,Mumbai,8,583.19,2026-05-19
+T00496,Bluetooth Speaker,Electronics,Faridabad,1,2999.93,2026-13-45
+T00497,Smart Watch,Electronics,Mumbai,1,5966.5,2026-10-11
+T00498,Water Purifier,Home Appliances,Delhi,3,15324.87,2026-07-17
+T00499,T-Shirt,Clothing,Chennai,7,586.54,2026-02-13
+T00500,Microwave Oven,Home Appliances,Bengaluru,3,10273.08,2026-07-14
+T00501,Bluetooth Speaker,Electronics,Bengaluru,3,3072.72,2026-09-10
+T00502,Headphones,Electronics,Kolkata,2,2467.34,2026-08-04
+T00503,Cooking Oil 1L,Grocery,Pune,3,175.0,2026-05-07
+T00504,Water Purifier,Home Appliances,Bengaluru,3,13617.09,2026-02-24
+T00505,T-Shirt,Clothing,Faridabad,1,653.86,2026-06-20
+T00506,Jeans,Clothing,Kolkata,8,1740.51,2026-03-11
+T00507,Jeans,Clothing,Faridabad,4,1792.44,2026-04-01
+T00508,Jeans,Clothing,Chennai,5,1884.55,2026-09-09
+T00509,Jeans,Clothing,Hyderabad,7,1720.91,2026-07-21
+T00510,Smart Watch,Electronics,Bengaluru,2,6619.9,2026-10-07
+T00511,Mixer Grinder,Home Appliances,Chennai,1,4144.28,2026-08-25
+T00512,Rice 5kg,Grocery,Faridabad,10,479.82,2026-02-05
+T00513,Cooking Oil 1L,Grocery,Kolkata,5,184.8,2026-05-04
+T00514,Bluetooth Speaker,Electronics,Pune,4,3385.01,2026-02-07
+T00515,Water Purifier,Home Appliances,Faridabad,2,14738.51,2026-10-01
+T00516,Mixer Grinder,Home Appliances,,1,4020.95,2026-07-04
+T00517,Smart Watch,Electronics,Bengaluru,2,6704.88,2026-07-01
+T00518,Water Purifier,Home Appliances,Hyderabad,1,14683.34,2026-07-24
+T00519,Sandals,Footwear,Chennai,1,811.9,2026-05-13
+T00520,Tea 500g,Grocery,Chennai,17,263.02,2026-10-22
+T00521,Rice 5kg,Grocery,Bengaluru,12,440.2,2026-10-29
+T00522,Jacket,Clothing,Faridabad,1,3487.94,2026-06-01
+T00523,,Electronics,Hyderabad,1,2665.66,2026-03-14
+T00524,T-Shirt,Clothing,Pune,6,594.64,2026-04-16
+T00525,Jacket,Clothing,Hyderabad,8,3218.34,2026-08-20
+T00526,Headphones,Electronics,Delhi,3,2272.34,2026-02-28
+T00527,Jeans,Clothing,Chennai,2,1863.77,2026-03-26
+T00528,Tea 500g,Grocery,Faridabad,6,262.7,2026-06-19
+T00529,Rice 5kg,Grocery,Bengaluru,8,476.8,2026-04-05
+T00530,Sandals,Footwear,Pune,4,815.25,2026-04-12
+T00531,Microwave Oven,Home Appliances,Chennai,2,10755.44,2026-04-20
+T00532,Bookshelf,Furniture,Mumbai,3,5839.6,2026-02-02
+T00533,Mixer Grinder,Home Appliances,Pune,1,3698.0,2026-04-11
+T00534,Smart Watch,Electronics,Hyderabad,3,6721.91,2026-09-08
+T00535,Water Purifier,Home Appliances,Mumbai,2,14822.79,2026-10-28
+T00536,Jacket,Clothing,Kolkata,6,3741.86,2026-03-30
+T00537,Water Purifier,Home Appliances,Hyderabad,3,13295.78,2026-03-10
+T00538,Smart Watch,Electronics,Hyderabad,2,6246.99,2026-04-04
+T00539,Bluetooth Speaker,Electronics,Faridabad,4,3147.67,2026-03-12
+T00540,Sandals,Footwear,Bengaluru,2,897.6,2026-10-03
+T00541,Mixer Grinder,Home Appliances,Bengaluru,1,3792.13,2026-03-13
+T00542,Jeans,Clothing,Delhi,8,1842.99,2026-07-03
+T00543,Cooking Oil 1L,Grocery,Pune,5,169.02,2026-07-16
+T00544,Sandals,Footwear,Pune,4,884.81,2026-08-16
+T00545,LED TV,Electronics,Kolkata,1,38497.02,2026-04-23
+T00546,Smartphone,Electronics,Bengaluru,3,20789.31,2026-05-28
+T00547,Rice 5kg,Grocery,Mumbai,19,471.83,2026-13-45
+T00548,Microwave Oven,Home Appliances,Hyderabad,1,10489.36,2026-10-06
+T00549,Mixer Grinder,Home Appliances,Chennai,1,3997.6,2026-08-14
+T00550,Sandals,Footwear,Kolkata,1,942.48,2026-05-07
+T00551,Smartphone,Electronics,Pune,4,20956.39,2026-02-14
+T00552,Smart Watch,Electronics,Hyderabad,2,6122.84,2026-10-29
+T00553,Water Purifier,Home Appliances,Chennai,3,14291.68,2026-03-13
+T00554,Office Chair,Furniture,Kolkata,1,,2026-09-30
+T00555,Water Purifier,Home Appliances,Kolkata,3,13538.29,2026-05-30
+T00556,Microwave Oven,Home Appliances,Mumbai,2,11995.27,2026-09-21
+T00557,Bluetooth Speaker,Electronics,Bengaluru,4,3468.01,2026-05-22
+T00558,Bluetooth Speaker,Electronics,Chennai,2,2973.6,2026-06-14
+T00559,Running Shoes,Footwear,Faridabad,,3899.42,2026-05-18
+T00560,Running Shoes,Footwear,Faridabad,4,3843.43,2026-02-17
+T00561,Tea 500g,Grocery,Pune,9,270.12,2026-07-08
+T00562,Cooking Oil 1L,Grocery,Pune,11,182.95,2026-02-17
+T00563,Jacket,Clothing,Chennai,2,3706.97,2026-07-23
+T00564,Sandals,Footwear,Kolkata,2,899.05,2026-06-15
+T00565,Jeans,Clothing,Hyderabad,3,1823.81,2026-09-06
+T00566,Smartphone,Electronics,Delhi,1,20238.13,2026-08-24
+T00567,Smart Watch,Electronics,Faridabad,2,6423.67,2026-01-01
+T00568,Office Chair,Furniture,Bengaluru,3,8114.11,2026-06-04
+T00569,Bookshelf,Furniture,Mumbai,1,5670.05,2026-05-09
+T00570,Jacket,Clothing,Chennai,3,3186.25,2026-06-06
+T00571,Sandals,Footwear,Chennai,1,936.67,2026-01-01
+T00572,Cooking Oil 1L,Grocery,Pune,3,166.78,2026-04-26
+T00573,Laptop,Electronics,Faridabad,1,57151.57,2026-03-03
+T00574,Bluetooth Speaker,Electronics,Mumbai,4,2925.33,2026-07-16
+T00575,Smart Watch,Electronics,Bengaluru,1,6257.36,2026-06-03
+T00576,Running Shoes,Footwear,Mumbai,2,4318.92,2026-03-15
+T00577,Tea 500g,Grocery,Pune,19,234.44,2026-03-26
+T00578,Jacket,Clothing,Faridabad,4,3589.66,2026-03-19
+T00579,Water Purifier,Home Appliances,Mumbai,3,14332.91,2026-04-22
+T00580,Smart Watch,Electronics,Faridabad,2,6828.18,2026-10-29
+T00581,Jacket,Clothing,Chennai,7,3370.15,2026-13-45
+T00582,Bookshelf,Furniture,Kolkata,3,5042.67,2026-10-11
+T00583,Laptop,Electronics,Chennai,3,51759.9,2026-09-18
+T00584,Running Shoes,Footwear,Pune,3,4322.78,2026-05-03
+T00585,Running Shoes,Footwear,Delhi,1,3982.51,2026-02-06
+T00586,Jacket,Clothing,Faridabad,6,3242.39,2026-10-19
+T00587,Jacket,Clothing,Delhi,3,3683.91,2026-02-07
+T00588,Microwave Oven,Home Appliances,Delhi,1,9930.35,2026-04-21
+T00589,Smartphone,Electronics,Faridabad,4,22029.09,2026-09-14
+T00590,Sandals,Footwear,Bengaluru,4,824.84,2026-10-02
+T00591,Bookshelf,Furniture,Chennai,1,5290.9,2026-09-19
+T00592,Bluetooth Speaker,Electronics,Kolkata,3,3130.07,2026-02-03
+T00593,Sandals,Footwear,Faridabad,2,820.42,2026-02-14
+T00594,Smart Watch,Electronics,Kolkata,4,6645.99,2026-01-29
+T00595,LED TV,Electronics,Delhi,1,34296.25,2026-03-12
+T00596,LED TV,Electronics,Kolkata,4,41442.92,2026-09-25
+T00597,LED TV,Electronics,Mumbai,3,35164.67,2026-05-18
+T00598,Laptop,Electronics,Mumbai,3,58378.19,2026-05-20
+T00599,Bookshelf,Furniture,Pune,3,6022.56,2026-02-09
+T00600,Rice 5kg,Grocery,Bengaluru,17,437.41,2026-09-13
+T00601,Jacket,Clothing,Mumbai,3,3328.58,2026-02-22
+T00602,Study Table,Furniture,Delhi,3,9015.88,2026-01-23
+T00603,Study Table,Furniture,Bengaluru,1,8949.18,2026-07-16
+T00604,LED TV,Electronics,Chennai,1,38401.77,2026-08-03
+T00605,Jeans,Clothing,Kolkata,4,1769.85,2026-06-13
+T00606,Headphones,Electronics,Bengaluru,3,2309.7,2026-01-27
+T00607,Study Table,Furniture,Mumbai,3,9866.54,2026-07-25
+T00608,Rice 5kg,Grocery,Hyderabad,10,474.62,2026-06-09
+T00609,Headphones,Electronics,Kolkata,4,2253.98,2026-04-13
+T00610,Microwave Oven,Home Appliances,Pune,2,11527.07,2026-05-05
+T00611,Jacket,Clothing,Chennai,8,3848.45,2026-04-11
+T00612,Bluetooth Speaker,Electronics,Chennai,1,3476.73,2026-01-13
+T00613,Mixer Grinder,Home Appliances,Hyderabad,2,3903.32,2026-01-05
+T00614,Laptop,Electronics,Mumbai,4,58839.07,2026-06-07
+T00615,Office Chair,Furniture,Pune,3,8224.67,2026-08-03
+T00616,Smartphone,Electronics,Delhi,2,22931.27,2026-02-17
+T00617,Study Table,Furniture,Pune,3,8843.5,2026-07-10
+T00618,Headphones,Electronics,Mumbai,1,2502.71,2026-07-21
+T00619,Microwave Oven,Home Appliances,Chennai,3,10037.02,2026-03-08
+T00620,T-Shirt,Clothing,Hyderabad,5,642.11,2026-07-21
+T00621,Jeans,Clothing,Chennai,8,1717.9,2026-02-08
+T00622,Bluetooth Speaker,Electronics,Pune,1,2979.46,2026-03-26
+T00623,Rice 5kg,Grocery,Hyderabad,11,441.59,2026-10-02
+T00624,Office Chair,Furniture,Mumbai,2,7212.46,2026-05-16
+T00625,Headphones,Electronics,Delhi,2,2653.8,2026-06-05
+T00626,Office Chair,Furniture,Hyderabad,2,6972.49,2026-05-08
+T00627,Running Shoes,Footwear,Kolkata,5,3821.12,2026-06-03
+T00628,LED TV,Electronics,Chennai,1,41435.93,2026-08-20
+T00629,Smart Watch,Electronics,Mumbai,4,5982.48,2026-03-13
+T00630,Laptop,Electronics,Bengaluru,1,58634.1,2026-04-24
+T00631,Office Chair,Furniture,Kolkata,2,7308.36,2026-02-13
+T00632,Headphones,Electronics,Pune,1,2748.58,2026-04-12
+T00633,Bluetooth Speaker,Electronics,Mumbai,1,3459.25,2026-06-19
+T00634,Smartphone,Electronics,Faridabad,4,20022.81,2026-10-21
+T00635,Running Shoes,Footwear,Bengaluru,4,3804.77,2026-08-07
+T00636,Jacket,Clothing,Kolkata,4,3785.81,2026-05-21
+T00637,Rice 5kg,Grocery,Kolkata,5,408.12,2026-05-06
+T00638,Cooking Oil 1L,Grocery,Delhi,14,193.78,2026-09-03
+T00639,Headphones,Electronics,Chennai,3,2441.51,2026-08-03
+T00640,Tea 500g,Grocery,Delhi,8,266.8,2026-10-06
+T00641,Running Shoes,Footwear,Hyderabad,3,4182.93,2026-09-06
+T00642,Microwave Oven,Home Appliances,Bengaluru,3,,2026-05-19
+T00643,Laptop,Electronics,Kolkata,3,56068.28,2026-01-16
+T00644,Smartphone,Electronics,Chennai,4,22129.5,2026-10-27
+T00645,LED TV,Electronics,Kolkata,1,36083.71,2026-05-04
+T00646,Mixer Grinder,Home Appliances,Faridabad,3,3462.49,2026-04-23
+T00647,Jacket,Clothing,Hyderabad,3,3273.27,2026-10-31
+T00648,Jacket,Clothing,Bengaluru,1,3642.42,2026-06-30
+T00649,Microwave Oven,Home Appliances,Kolkata,1,11740.73,2026-09-10
+T00650,LED TV,Electronics,Chennai,4,34488.52,2026-01-29
+T00651,Water Purifier,Home Appliances,Delhi,1,13107.79,2026-09-02
+T00652,Jeans,Clothing,Bengaluru,4,1910.32,2026-06-24
+T00653,Jeans,Clothing,Bengaluru,1,1627.89,2026-10-28
+T00654,Smart Watch,Electronics,Faridabad,3,7098.73,2026-07-11
+T00655,Microwave Oven,Home Appliances,Bengaluru,1,10640.43,2026-06-15
+T00656,LED TV,Electronics,Hyderabad,4,40218.0,2026-09-07
+T00657,LED TV,Electronics,Bengaluru,3,35896.6,2026-10-29
+T00658,Running Shoes,Footwear,Bengaluru,3,4396.56,2026-05-31
+T00659,LED TV,Electronics,Faridabad,1,41410.79,2026-10-21
+T00660,Microwave Oven,Home Appliances,Chennai,1,10300.58,2026-06-12
+T00661,Microwave Oven,Home Appliances,Hyderabad,1,11960.71,2026-03-14
+T00662,Headphones,Electronics,Bengaluru,2,2423.41,2026-06-13
+T00663,Headphones,Electronics,Chennai,3,2473.31,2026-05-16
+T00664,Study Table,Furniture,Mumbai,3,8222.03,2026-05-12
+T00665,Laptop,Electronics,Bengaluru,1,53745.31,2026-08-03
+T00666,Sandals,Footwear,Faridabad,4,968.72,2026-06-29
+T00667,Smart Watch,Electronics,Chennai,4,6875.35,2026-10-23
+T00668,LED TV,Electronics,Kolkata,4,34760.19,2026-01-18
+T00669,Laptop,Electronics,Mumbai,3,52372.4,2026-02-23
+T00670,Jeans,Clothing,Mumbai,3,1939.66,2026-03-24
+T00671,Mixer Grinder,Home Appliances,Delhi,1,3676.84,2026-09-05
+T00672,Sandals,Footwear,Bengaluru,2,919.32,2026-08-11
+T00673,Smartphone,Electronics,Faridabad,1,21256.82,2026-04-08
+T00674,Mixer Grinder,Home Appliances,Kolkata,3,4123.44,2026-10-04
+T00675,T-Shirt,Clothing,Faridabad,5,568.51,2026-01-26
+T00676,Microwave Oven,Home Appliances,Delhi,3,11747.68,2026-03-20
+T00677,Jacket,Clothing,Pune,1,3449.32,2026-05-31
+T00678,Office Chair,Furniture,Kolkata,1,6788.6,2026-03-29
+T00679,Headphones,Electronics,Faridabad,4,2671.88,2026-06-07
+T00680,Cooking Oil 1L,Grocery,Mumbai,16,194.22,2026-05-16
+T00681,Mixer Grinder,Home Appliances,Hyderabad,2,3560.51,2026-07-15
+T00682,LED TV,Electronics,Pune,4,34539.09,2026-08-14
+T00683,Bookshelf,Furniture,Delhi,1,5870.79,2026-10-16
+T00684,Bluetooth Speaker,Electronics,Faridabad,1,2934.85,2026-06-26
+T00685,Microwave Oven,Home Appliances,Faridabad,1,11117.92,2026-07-18
+T00686,Mixer Grinder,Home Appliances,Chennai,3,4078.84,2026-09-01
+T00687,Cooking Oil 1L,Grocery,Bengaluru,-3,164.84,2026-01-18
+T00688,Smart Watch,Electronics,Chennai,4,6074.74,2026-03-27
+T00689,Office Chair,Furniture,Faridabad,1,6814.01,2026-02-10
+T00690,Office Chair,Furniture,Hyderabad,3,6971.82,2026-05-13
+T00691,Headphones,Electronics,Hyderabad,1,2444.05,2026-07-23
+T00692,Bookshelf,Furniture,Faridabad,,5453.97,2026-01-07
+T00693,Smart Watch,Electronics,Mumbai,4,6044.54,2026-10-18
+T00694,Smart Watch,Electronics,Hyderabad,1,6871.47,2026-10-02
+T00695,Sandals,Footwear,Pune,3,878.95,2026-09-06
+T00696,Smartphone,Electronics,Faridabad,2,21011.82,2026-03-15
+T00697,Smartphone,Electronics,Chennai,4,23714.13,2026-06-19
+T00698,Smartphone,Electronics,Delhi,4,23851.67,2026-07-10
+T00699,Jeans,Clothing,Mumbai,5,1731.94,2026-09-09
+T00700,Study Table,Furniture,Hyderabad,1,8640.86,2026-08-15
+T00701,Bookshelf,Furniture,Chennai,3,5408.45,2026-02-15
+T00702,Rice 5kg,Grocery,Pune,7,487.21,2026-07-28
+T00703,Tea 500g,Grocery,Bengaluru,12,276.69,2026-09-21
+T00704,Headphones,Electronics,Bengaluru,3,2604.78,2026-07-26
+T00705,Tea 500g,Grocery,Chennai,19,235.51,2026-04-09
+T00706,Smartphone,Electronics,Hyderabad,2,19945.51,2026-01-26
+T00707,Office Chair,Furniture,Faridabad,2,7302.53,2026-08-26
+T00708,Smart Watch,Electronics,Pune,1,6164.52,2026-09-08
+T00709,LED TV,Electronics,Hyderabad,4,38660.29,2026-06-29
+T00710,LED TV,Electronics,Kolkata,3,39892.1,2026-02-16
+T00711,Laptop,Electronics,Chennai,4,50046.16,2026-10-20
+T00712,Study Table,Furniture,Kolkata,3,8505.2,2026-04-16
+T00713,Sandals,Footwear,Pune,5,813.61,2026-01-05
+T00714,Bluetooth Speaker,Electronics,Chennai,2,3264.73,2026-01-05
+T00715,Bookshelf,Furniture,Kolkata,3,5835.59,2026-06-06
+T00716,Sandals,Footwear,Kolkata,4,963.29,2026-08-24
+T00717,Office Chair,Furniture,Faridabad,2,7203.22,2026-09-24
+T00718,Microwave Oven,Home Appliances,Kolkata,1,9916.16,2026-07-11
+T00719,T-Shirt,Clothing,Kolkata,2,597.81,2026-06-22
+T00720,Jeans,Clothing,Chennai,-1,1714.01,2026-06-02
+T00721,Bluetooth Speaker,Electronics,Hyderabad,2,3455.8,2026-07-26
+T00722,Bluetooth Speaker,Electronics,Kolkata,1,3299.46,2026-06-01
+T00723,Sandals,Footwear,Chennai,4,879.89,2026-01-19
+T00724,Jeans,Clothing,Hyderabad,4,1867.07,2026-09-01
+T00725,Tea 500g,Grocery,Bengaluru,10,277.96,2026-10-13
+T00726,T-Shirt,Clothing,Bengaluru,2,596.49,2026-05-13
+T00727,Jeans,Clothing,Kolkata,2,1700.01,2026-04-25
+T00728,Sandals,Footwear,Kolkata,3,876.9,2026-10-27
+T00729,Rice 5kg,Grocery,Mumbai,4,447.35,2026-10-26
+T00730,Cooking Oil 1L,Grocery,Kolkata,7,180.02,2026-07-15
+T00731,Sandals,Footwear,Bengaluru,1,966.75,2026-03-19
+T00732,Office Chair,Furniture,Pune,2,7363.79,2026-10-19
+T00733,Bluetooth Speaker,Electronics,Mumbai,3,3431.93,2026-04-03
+T00734,Cooking Oil 1L,Grocery,Hyderabad,11,184.72,2026-04-01
+T00735,Smartphone,Electronics,Bengaluru,1,21789.03,2026-04-18
+T00736,Microwave Oven,Home Appliances,Bengaluru,1,10977.07,2026-02-15
+T00737,Water Purifier,Home Appliances,Faridabad,2,14887.11,2026-07-26
+T00738,Cooking Oil 1L,Grocery,Chennai,13,162.17,2026-10-01
+T00739,Jacket,Clothing,Chennai,1,3774.4,2026-09-29
+T00740,Laptop,Electronics,Chennai,1,56393.56,2026-05-08
+T00741,Jacket,Clothing,Kolkata,5,3240.25,2026-07-16
+T00742,LED TV,Electronics,Kolkata,1,40461.21,2026-06-02
+T00743,Rice 5kg,Grocery,Faridabad,17,458.67,2026-06-22
+T00744,Bluetooth Speaker,Electronics,Hyderabad,3,3517.53,2026-09-08
+T00745,Office Chair,Furniture,Delhi,1,8172.13,2026-07-26
+T00746,Study Table,Furniture,Chennai,1,9408.9,2026-03-09
+T00747,Laptop,Electronics,Faridabad,2,50854.78,2026-01-20
+T00748,Bookshelf,Furniture,Mumbai,3,5635.45,2026-01-25
+T00749,Laptop,Electronics,Pune,1,57087.25,2026-08-02
+T00750,Running Shoes,Footwear,Bengaluru,1,4239.72,2026-08-31
+T00751,Office Chair,Furniture,Kolkata,3,7778.61,2026-01-05
+T00752,Sandals,Footwear,Bengaluru,1,929.25,2026-05-19
+T00753,Sandals,Footwear,Kolkata,1,902.09,2026-03-02
+T00754,Smart Watch,Electronics,Kolkata,1,6497.06,2026-04-13
+T00755,Tea 500g,Grocery,Kolkata,7,252.61,2026-07-29
+T00756,LED TV,Electronics,Pune,1,38365.85,2026-04-17
+T00757,Jeans,Clothing,Mumbai,4,1620.99,2026-02-15
+T00758,Microwave Oven,Home Appliances,Mumbai,3,10987.03,2026-02-16
+T00759,Smart Watch,Electronics,Kolkata,3,6687.64,2026-08-22
+T00760,Bookshelf,Furniture,Delhi,2,5005.09,2026-03-31
+T00761,T-Shirt,Clothing,Faridabad,6,636.19,2026-06-10
+T00762,Smart Watch,Electronics,Delhi,1,6956.62,2026-01-24
+T00763,Bluetooth Speaker,Electronics,Kolkata,2,3090.34,2026-08-13
+T00764,Headphones,Electronics,Mumbai,3,2657.48,2026-04-04
+T00765,Running Shoes,Footwear,Faridabad,4,4588.34,2026-05-20
+T00766,Cooking Oil 1L,Grocery,Mumbai,14,185.36,2026-03-27
+T00767,Bluetooth Speaker,Electronics,Mumbai,1,3508.2,2026-03-23
+T00768,Sandals,Footwear,Pune,5,896.88,2026-10-19
+T00769,LED TV,Electronics,Bengaluru,4,40121.65,2026-01-15
+T00770,Cooking Oil 1L,Grocery,Pune,16,166.07,2026-07-30
+T00771,Smartphone,Electronics,Delhi,1,20951.1,2026-06-10
+T00772,Tea 500g,Grocery,Hyderabad,19,271.64,2026-04-25
+T00773,Tea 500g,Grocery,Faridabad,17,269.79,2026-02-18
+T00774,Study Table,Furniture,Bengaluru,2,8722.35,2026-07-17
+T00775,Mixer Grinder,Home Appliances,Pune,3,3461.47,2026-03-22
+T00776,Cooking Oil 1L,Grocery,Hyderabad,6,164.7,2026-09-09
+T00777,Study Table,Furniture,Chennai,2,9846.26,2026-01-26
+T00778,Mixer Grinder,Home Appliances,Mumbai,3,3707.76,2026-05-01
+T00779,Rice 5kg,Grocery,Mumbai,15,477.11,2026-08-18
+T00780,Cooking Oil 1L,Grocery,Delhi,15,173.38,2026-09-12
+T00781,Smart Watch,Electronics,Delhi,4,6386.04,2026-10-13
+T00782,Headphones,Electronics,Chennai,3,2695.06,2026-10-15
+T00783,Rice 5kg,Grocery,Chennai,11,437.7,2026-01-28
+T00784,Rice 5kg,Grocery,Hyderabad,11,455.41,2026-08-31
+T00785,Rice 5kg,Grocery,Delhi,4,413.77,2026-04-24
+T00786,Jeans,Clothing,Hyderabad,6,1918.76,2026-05-30
+T00787,Smart Watch,Electronics,Bengaluru,1,7015.94,2026-09-10
+T00788,Sandals,Footwear,Chennai,1,855.77,2026-04-11
+T00789,Smart Watch,Electronics,Hyderabad,4,6130.27,2026-04-08
+T00790,Smart Watch,Electronics,Mumbai,4,5910.45,2026-10-29
+T00791,Rice 5kg,Grocery,Bengaluru,15,464.26,2026-09-16
+T00792,Cooking Oil 1L,Grocery,Faridabad,1,181.09,2026-01-25
+T00793,Microwave Oven,Home Appliances,Bengaluru,2,11933.62,2026-04-01
+T00794,Bluetooth Speaker,Electronics,Faridabad,1,3127.94,2026-06-14
+T00795,Sandals,Footwear,Kolkata,5,974.86,2026-05-08
+T00796,Running Shoes,Footwear,Bengaluru,3,4595.21,2026-08-20
+T00797,Bluetooth Speaker,Electronics,Kolkata,4,3265.62,2026-09-20
+T00798,Mixer Grinder,Home Appliances,Chennai,2,3961.02,2026-10-11
+T00799,Office Chair,Furniture,Hyderabad,1,7686.25,2026-05-29
+T00800,Bluetooth Speaker,Electronics,Mumbai,2,3202.49,2026-06-15
+T00801,Jacket,Clothing,Kolkata,8,3557.96,2026-08-02
+T00802,Sandals,Footwear,Faridabad,-3,904.09,2026-01-13
+T00803,Bluetooth Speaker,Electronics,Kolkata,1,3308.96,2026-04-13
+T00804,LED TV,Electronics,Delhi,3,39393.77,2026-03-16
+T00805,T-Shirt,Clothing,Hyderabad,4,630.43,2026-01-17
+T00806,Rice 5kg,Grocery,Chennai,4,460.45,2026-10-15
+T00807,Mixer Grinder,Home Appliances,Delhi,2,3600.57,2026-05-28
+T00808,Running Shoes,Footwear,Delhi,4,4129.92,2026-06-10
+T00809,Laptop,Electronics,Chennai,3,51733.96,2026-08-15
+T00810,Jacket,Clothing,Kolkata,4,3693.3,2026-04-10
+T00811,Rice 5kg,Grocery,Bengaluru,6,493.51,2026-02-08
+T00812,LED TV,Electronics,Kolkata,1,37066.71,2026-08-08
+T00813,Mixer Grinder,Home Appliances,Kolkata,2,3518.85,2026-10-27
+T00814,Laptop,Electronics,Delhi,3,54629.64,2026-03-21
+T00815,Bluetooth Speaker,Electronics,Pune,3,3262.0,2026-06-04
+T00816,Microwave Oven,Home Appliances,Chennai,3,10687.79,2026-06-12
+T00817,LED TV,Electronics,Faridabad,1,40175.56,2026-03-23
+T00818,Mixer Grinder,Home Appliances,Chennai,3,3726.6,2026-06-28
+T00819,Office Chair,Furniture,Kolkata,3,7247.83,2026-07-04
+T00820,Office Chair,Furniture,Delhi,3,7545.75,2026-10-15
+T00821,Smart Watch,Electronics,Delhi,3,6429.37,2026-05-05
+T00822,Jeans,Clothing,Faridabad,7,1949.74,2026-02-28
+T00823,Bookshelf,Furniture,Hyderabad,3,5746.37,2026-01-13
+T00824,Tea 500g,Grocery,Kolkata,17,257.17,2026-01-23
+T00825,Office Chair,Furniture,Bengaluru,2,7520.84,2026-02-19
+T00826,Mixer Grinder,Home Appliances,Chennai,3,3425.57,2026-02-03
+T00827,Office Chair,Furniture,Chennai,3,7386.31,2026-02-23
+T00828,Mixer Grinder,Home Appliances,Mumbai,3,4087.76,2026-08-11
+T00829,Bluetooth Speaker,Electronics,Delhi,1,3173.9,2026-06-19
+T00830,Headphones,Electronics,Mumbai,1,2277.13,2026-05-09
+T00831,Microwave Oven,Home Appliances,Faridabad,1,11904.17,2026-07-28
+T00832,Rice 5kg,Grocery,Faridabad,13,443.97,2026-01-09
+T00833,Smart Watch,Electronics,Delhi,1,6683.85,2026-02-02
+T00834,Headphones,Electronics,Kolkata,3,2714.02,2026-02-24
+T00835,T-Shirt,Clothing,Faridabad,2,573.78,2026-08-13
+T00836,Running Shoes,Footwear,Chennai,1,4178.15,2026-10-01
+T00837,Bluetooth Speaker,Electronics,Kolkata,4,3389.93,2026-10-07
+T00838,Bluetooth Speaker,Electronics,Delhi,3,3313.46,2026-07-11
+T00839,Mixer Grinder,Home Appliances,Delhi,3,3527.44,2026-01-22
+T00840,Microwave Oven,Home Appliances,Mumbai,3,10766.98,2026-10-08
+T00841,T-Shirt,Clothing,Chennai,4,629.8,2026-06-26
+T00842,Sandals,Footwear,Chennai,5,835.64,2026-04-05
+T00843,Water Purifier,Home Appliances,Delhi,2,,2026-04-03
+T00844,Mixer Grinder,Home Appliances,Kolkata,2,3909.95,2026-02-07
+T00845,Headphones,Electronics,Pune,3,2299.1,2026-10-25
+T00846,Jeans,Clothing,Mumbai,6,1666.16,2026-05-01
+T00847,T-Shirt,Clothing,Pune,2,648.01,2026-06-12
+T00848,Rice 5kg,Grocery,Bengaluru,11,460.47,2026-06-06
+T00849,Microwave Oven,Home Appliances,Faridabad,3,10701.89,2026-06-11
+T00850,LED TV,Electronics,Faridabad,1,36580.43,2026-04-24
+T00851,Bookshelf,Furniture,Pune,2,5097.74,2026-06-19
+T00852,Rice 5kg,Grocery,Pune,15,437.29,2026-06-06
+T00853,Mixer Grinder,Home Appliances,Kolkata,1,3553.59,2026-02-11
+T00854,Bluetooth Speaker,Electronics,Mumbai,2,3048.47,2026-02-09
+T00855,Laptop,Electronics,Faridabad,1,58439.07,2026-10-24
+T00856,Microwave Oven,Home Appliances,Kolkata,1,11893.87,2026-10-10
+T00857,Mixer Grinder,Home Appliances,Hyderabad,3,3778.8,2026-03-18
+T00858,Running Shoes,Footwear,Kolkata,2,4528.81,2026-10-29
+T00859,Bluetooth Speaker,Electronics,Faridabad,4,3200.72,2026-02-16
+T00860,Jacket,Clothing,Bengaluru,1,3613.87,2026-03-26
+T00861,Rice 5kg,Grocery,Bengaluru,6,421.12,2026-10-17
+T00862,Cooking Oil 1L,Grocery,Chennai,12,163.46,2026-09-07
+T00863,Headphones,Electronics,Chennai,3,2434.72,2026-01-22
+T00864,Tea 500g,Grocery,Delhi,12,254.18,2026-08-21
+T00865,Smartphone,Electronics,Kolkata,3,20254.19,2026-09-24
+T00866,Bookshelf,Furniture,Faridabad,3,5548.79,2026-03-31
+T00867,Running Shoes,Footwear,Kolkata,3,4273.65,2026-02-09
+T00868,Running Shoes,Footwear,Hyderabad,2,4213.75,2026-06-30
+T00869,Cooking Oil 1L,Grocery,Bengaluru,16,193.94,2026-01-04
+T00870,Rice 5kg,Grocery,Kolkata,6,425.7,2026-09-21
+T00871,Office Chair,Furniture,Mumbai,1,7030.36,2026-07-05
+T00872,Study Table,Furniture,Pune,2,9560.11,2026-02-28
+T00873,Cooking Oil 1L,Grocery,Faridabad,16,169.59,2026-03-24
+T00874,Laptop,Electronics,Bengaluru,2,49974.59,2026-10-21
+T00875,Bluetooth Speaker,Electronics,Delhi,1,3450.11,2026-03-17
+T00876,LED TV,Electronics,Faridabad,3,41210.6,2026-09-22
+T00877,Water Purifier,Home Appliances,Mumbai,3,14899.11,2026-05-26
+T00878,Office Chair,Furniture,Pune,2,7659.79,2026-08-30
+T00879,LED TV,Electronics,Bengaluru,2,40510.76,2026-03-15
+T00880,Water Purifier,Home Appliances,Hyderabad,3,14531.33,2026-03-27
+T00881,Rice 5kg,Grocery,Faridabad,20,458.15,2026-04-28
+T00882,Running Shoes,Footwear,Faridabad,2,3871.2,2026-04-14
+T00883,Bluetooth Speaker,Electronics,Mumbai,1,2993.55,2026-01-20
+T00884,Headphones,Electronics,Delhi,4,2579.7,2026-10-04
+T00885,,Footwear,Faridabad,5,885.72,2026-01-23
+T00886,Study Table,Furniture,Hyderabad,2,9521.2,2026-07-15
+T00887,Microwave Oven,Home Appliances,Mumbai,3,11897.29,2026-10-22
+T00888,Sandals,Footwear,Mumbai,2,855.81,2026-04-30
+T00889,T-Shirt,Clothing,Delhi,7,570.94,2026-01-03
+T00890,Microwave Oven,Home Appliances,Faridabad,3,10159.22,2026-01-04
+T00891,Office Chair,Furniture,Hyderabad,3,7956.43,2026-07-29
+T00892,Smart Watch,Electronics,Kolkata,2,6403.89,2026-10-27
+T00893,Bookshelf,Furniture,Kolkata,3,5415.92,2026-07-07
+T00894,Running Shoes,Footwear,Pune,2,4127.11,2026-10-13
+T00895,LED TV,Electronics,Kolkata,3,38449.11,2026-09-05
+T00896,T-Shirt,Clothing,Bengaluru,6,632.9,2026-07-23
+T00897,Smart Watch,Electronics,Mumbai,2,6430.57,2026-03-24
+T00898,Office Chair,Furniture,Delhi,3,7350.84,2026-06-23
+T00899,LED TV,Electronics,Mumbai,4,41530.73,2026-01-03
+T00900,Bluetooth Speaker,Electronics,Mumbai,4,3472.55,2026-08-11
+T00901,Headphones,Electronics,Delhi,3,2360.89,2026-02-10
+T00902,Running Shoes,Footwear,Kolkata,4,4295.73,2026-09-24
+T00903,Water Purifier,Home Appliances,Pune,1,15792.58,2026-03-31
+T00904,Rice 5kg,Grocery,Kolkata,1,423.15,2026-09-23
+T00905,Office Chair,Furniture,Chennai,1,7925.94,2026-09-19
+T00906,Water Purifier,Home Appliances,Chennai,1,15004.67,2026-07-04
+T00907,Laptop,Electronics,Faridabad,2,50455.27,2026-05-22
+T00908,Jacket,Clothing,Delhi,7,3433.82,2026-04-13
+T00909,Headphones,Electronics,Hyderabad,1,2524.8,2026-10-14
+T00910,Jacket,Clothing,Pune,5,3308.41,2026-04-10
+T00911,Running Shoes,Footwear,Faridabad,5,3783.91,2026-03-31
+T00912,Tea 500g,Grocery,Kolkata,4,263.05,2026-09-15
+T00913,Jeans,Clothing,Kolkata,2,1909.06,2026-05-12
+T00914,Rice 5kg,Grocery,Hyderabad,,455.69,2026-05-05
+T00915,Rice 5kg,Grocery,Pune,15,485.69,2026-01-15
+T00916,Smart Watch,Electronics,Chennai,3,5937.82,2026-04-23
+T00917,Jeans,Clothing,Delhi,7,1963.96,2026-09-22
+T00918,Bookshelf,Furniture,Hyderabad,1,5266.02,2026-07-24
+T00919,Headphones,Electronics,Chennai,2,2488.28,2026-07-01
+T00920,Microwave Oven,Home Appliances,Pune,2,10302.13,2026-04-08
+T00921,Office Chair,Furniture,Chennai,1,7853.14,2026-05-16
+T00922,Study Table,Furniture,Bengaluru,1,9602.89,2026-07-02
+T00923,Smart Watch,Electronics,Delhi,1,7046.24,2026-09-10
+T00924,Mixer Grinder,Home Appliances,Hyderabad,1,4064.49,2026-07-10
+T00925,Cooking Oil 1L,Grocery,Bengaluru,19,193.28,2026-09-09
+T00926,Tea 500g,Grocery,Bengaluru,9,254.69,2026-10-23
+T00927,Smartphone,Electronics,Delhi,4,21904.61,2026-10-04
+T00928,Tea 500g,Grocery,Pune,12,254.47,2026-03-31
+T00929,Smart Watch,Electronics,Delhi,4,6260.35,2026-01-05
+T00930,Office Chair,Furniture,Hyderabad,2,7621.51,2026-06-16
+T00931,Water Purifier,Home Appliances,Chennai,2,13592.74,2026-05-15
+T00932,Bookshelf,Furniture,Hyderabad,2,6004.38,2026-06-25
+T00933,LED TV,Electronics,Hyderabad,4,37421.97,2026-08-03
+T00934,Jacket,Clothing,Bengaluru,7,3345.74,2026-04-03
+T00935,Microwave Oven,Home Appliances,Kolkata,3,10402.85,2026-02-21
+T00936,Study Table,Furniture,Chennai,3,8877.99,2026-07-15
+T00937,Bluetooth Speaker,Electronics,Bengaluru,2,3182.71,2026-01-05
+T00938,Sandals,Footwear,Hyderabad,4,834.2,2026-09-22
+T00939,Cooking Oil 1L,Grocery,Delhi,10,171.04,2026-10-18
+T00940,Running Shoes,Footwear,Chennai,1,4360.06,2026-01-31
+T00941,Bookshelf,Furniture,Pune,2,5872.87,2026-02-19
+T00942,Jeans,Clothing,Kolkata,5,1749.95,2026-10-14
+T00943,Jacket,Clothing,Chennai,1,3438.23,2026-06-29
+T00944,Microwave Oven,Home Appliances,Bengaluru,3,11329.7,2026-10-03
+T00945,T-Shirt,Clothing,Pune,6,,2026-09-19
+T00946,Rice 5kg,Grocery,Pune,3,439.3,2026-05-27
+T00947,Bluetooth Speaker,Electronics,Faridabad,2,3289.97,2026-06-22
+T00948,Water Purifier,Home Appliances,Mumbai,3,14223.84,2026-02-06
+T00949,LED TV,Electronics,Kolkata,3,35934.46,2026-06-12
+T00950,Bookshelf,Furniture,Pune,3,5659.11,2026-05-19
+T00951,Jacket,Clothing,Delhi,8,3439.79,2026-04-05
+T00952,Bluetooth Speaker,Electronics,Chennai,2,3303.69,2026-02-10
+T00953,LED TV,Electronics,Pune,4,34982.87,2026-02-02
+T00954,Mixer Grinder,Home Appliances,Mumbai,1,3440.04,2026-07-23
+T00955,Smart Watch,Electronics,Faridabad,3,6653.53,2026-02-13
+T00956,T-Shirt,Clothing,Pune,4,569.69,2026-05-26
+T00957,Bluetooth Speaker,Electronics,Delhi,2,3217.12,2026-03-29
+T00958,Smartphone,Electronics,Pune,3,23585.62,2026-06-16
+T00959,Rice 5kg,Grocery,Pune,18,489.14,2026-10-08
+T00960,Bluetooth Speaker,Electronics,Faridabad,2,3258.13,2026-08-22
+T00961,Tea 500g,Grocery,Pune,18,250.1,2026-06-27
+T00962,Mixer Grinder,Home Appliances,Kolkata,1,4031.58,2026-08-15
+T00963,Jacket,Clothing,Delhi,7,3331.86,2026-06-05
+T00964,Laptop,Electronics,Delhi,2,53282.73,2026-08-29
+T00965,Cooking Oil 1L,Grocery,Kolkata,16,172.79,2026-08-09
+T00966,Water Purifier,Home Appliances,Hyderabad,1,15360.63,2026-10-08
+T00967,Office Chair,Furniture,Faridabad,2,8073.24,2026-08-12
+T00968,Study Table,Furniture,Faridabad,1,9386.89,2026-07-19
+T00969,Study Table,Furniture,Kolkata,2,8242.58,2026-05-03
+T00970,T-Shirt,Clothing,Bengaluru,5,589.55,2026-02-05
+T00971,Bluetooth Speaker,Electronics,Pune,3,2950.63,2026-08-22
+T00972,Bookshelf,Furniture,Hyderabad,3,5635.03,2026-04-07
+T00973,Laptop,Electronics,Delhi,2,50045.95,2026-10-01
+T00974,LED TV,Electronics,Pune,1,36344.07,2026-03-06
+T00975,Laptop,Electronics,Pune,2,50492.17,2026-01-08
+T00976,Office Chair,Furniture,Hyderabad,2,7380.36,2026-09-13
+T00977,Rice 5kg,Grocery,Delhi,2,434.72,2026-03-16
+T00978,Bookshelf,Furniture,Bengaluru,2,5028.52,2026-08-29
+T00979,Office Chair,Furniture,Mumbai,2,7975.88,2026-01-07
+T00980,Study Table,Furniture,Chennai,2,9488.21,2026-08-15
+T00981,Smartphone,Electronics,Chennai,2,21827.67,2026-02-18
+T00982,Cooking Oil 1L,Grocery,Hyderabad,13,186.53,2026-06-09
+T00983,LED TV,Electronics,Mumbai,1,39859.91,2026-10-09
+T00984,Bookshelf,Furniture,Hyderabad,2,5652.37,2026-04-12
+T00985,Smartphone,Electronics,Faridabad,2,24082.41,2026-05-01
+T00986,Jeans,Clothing,Mumbai,1,1680.25,2026-05-22
+T00987,Running Shoes,Footwear,Pune,2,3787.5,2026-01-22
+T00988,Water Purifier,Home Appliances,Chennai,1,14127.06,2026-02-15
+T00989,LED TV,Electronics,Delhi,4,34894.65,2026-06-23
+T00990,Smartphone,Electronics,Mumbai,3,22636.13,2026-10-02
+T00991,Bluetooth Speaker,Electronics,Hyderabad,4,3028.91,2026-10-13
+T00992,Rice 5kg,Grocery,Hyderabad,7,406.92,2026-07-13
+T00993,Bluetooth Speaker,Electronics,Pune,3,3455.14,2026-09-06
+T00994,Mixer Grinder,Home Appliances,Chennai,2,3832.48,2026-09-08
+T00995,Microwave Oven,Home Appliances,Pune,1,11095.97,2026-06-15
+T00996,Bookshelf,Furniture,Bengaluru,3,5955.92,2026-10-11
+T00997,Headphones,Electronics,Hyderabad,2,2474.69,2026-05-15
+T00998,Rice 5kg,Grocery,Faridabad,1,474.83,2026-09-17
+T00999,LED TV,Electronics,Chennai,1,38909.98,2026-07-06
+T01000,Jeans,Clothing,Faridabad,2,1856.98,2026-10-03
+T01001,Office Chair,Furniture,Bengaluru,3,7774.84,2026-10-10
+T01002,Water Purifier,Home Appliances,Mumbai,2,13985.54,2026-06-14
+T01003,Smart Watch,Electronics,Bengaluru,1,5906.91,2026-03-08
+T01004,Smartphone,Electronics,Mumbai,2,20271.04,2026-04-09
+T01005,Smartphone,Electronics,Kolkata,4,22694.85,2026-09-27
+T01006,Smartphone,Electronics,Delhi,3,20771.18,2026-02-06
+T01007,Office Chair,Furniture,Pune,3,7487.11,2026-02-10
+T01008,Smartphone,Electronics,Hyderabad,3,22255.29,2026-08-01
+T01009,Smartphone,Electronics,Kolkata,3,22127.69,2026-02-06
+T01010,Headphones,Electronics,Mumbai,2,2730.29,2026-02-19
+T01011,Study Table,Furniture,Chennai,3,8793.6,2026-04-09
+T01012,Microwave Oven,Home Appliances,Faridabad,3,11984.51,2026-10-13
+T01013,Smart Watch,Electronics,Mumbai,3,6726.84,2026-08-07
+T01014,LED TV,Electronics,Hyderabad,2,38379.74,2026-09-16
+T01015,LED TV,Electronics,Hyderabad,4,41294.75,2026-06-11
+T01016,Jacket,Clothing,Hyderabad,7,3684.93,2026-08-09
+T01017,Water Purifier,Home Appliances,Faridabad,1,14683.12,2026-04-20
+T01018,Mixer Grinder,Home Appliances,Pune,3,3613.11,2026-08-20
+T01019,Running Shoes,Footwear,Delhi,1,4390.1,2026-05-26
+T01020,Tea 500g,Grocery,Delhi,5,285.66,2026-06-04
+T01021,T-Shirt,Clothing,Delhi,4,565.78,2026-06-11
+T01022,Bookshelf,Furniture,Bengaluru,3,5512.4,2026-10-20
+T01023,Smart Watch,Electronics,Bengaluru,1,6448.48,2026-03-21
+T01024,Bookshelf,Furniture,Chennai,2,5928.59,2026-05-08
+T01025,Bookshelf,Furniture,Chennai,2,5051.1,2026-07-24
+T01026,Headphones,Electronics,Pune,3,2646.45,2026-03-30
+T01027,Microwave Oven,Home Appliances,Delhi,1,11209.51,2026-06-03
+T01028,Microwave Oven,Home Appliances,Hyderabad,2,10072.65,2026-01-29
+T01029,Jacket,Clothing,Chennai,7,3441.57,2026-03-03
+T01030,Water Purifier,Home Appliances,Delhi,1,14888.27,2026-07-15
+T01031,T-Shirt,Clothing,Bengaluru,1,578.32,2026-10-17
+T01032,Jeans,Clothing,Pune,4,1675.15,2026-07-21
+T01033,Water Purifier,Home Appliances,Faridabad,3,14513.72,2026-04-24
+T01034,T-Shirt,Clothing,Mumbai,7,557.76,2026-06-22
+T01035,Cooking Oil 1L,Grocery,Faridabad,19,188.83,2026-10-08
+T01036,Bookshelf,Furniture,Bengaluru,1,5388.38,2026-08-11
+T01037,Bluetooth Speaker,Electronics,Faridabad,4,3237.95,2026-09-07
+T01038,Microwave Oven,Home Appliances,Chennai,1,11134.57,2026-09-26
+T01039,Study Table,Furniture,Hyderabad,1,8579.26,2026-08-09
+T01040,Microwave Oven,Home Appliances,Faridabad,1,10147.57,2026-07-31
+T01041,Jacket,Clothing,Delhi,6,3283.34,2026-06-26
+T01042,T-Shirt,Clothing,Bengaluru,3,658.52,2026-08-15
+T01043,Rice 5kg,Grocery,Chennai,2,488.18,2026-04-30
+T01044,Jacket,Clothing,Mumbai,3,3680.41,2026-02-13
+T01045,Smartphone,Electronics,Kolkata,2,23975.34,2026-03-17
+T01046,Laptop,Electronics,Kolkata,3,57131.75,2026-02-26
+T01047,Rice 5kg,Grocery,Chennai,16,407.05,2026-04-18
+T01048,Office Chair,Furniture,Pune,3,7534.9,2026-05-13
+T01049,Water Purifier,Home Appliances,Faridabad,3,15927.68,2026-01-10
+T01050,Microwave Oven,Home Appliances,Bengaluru,3,11058.96,2026-05-11
+T01051,Smartphone,Electronics,Delhi,3,20683.06,2026-05-19
+T01052,Rice 5kg,Grocery,Hyderabad,1,410.99,2026-05-19
+T01053,Smart Watch,Electronics,Chennai,1,6230.24,2026-07-17
+T01054,Running Shoes,Footwear,Hyderabad,5,4600.35,2026-02-20
+T01055,Cooking Oil 1L,Grocery,Chennai,20,181.14,2026-04-06
+T01056,Tea 500g,Grocery,Delhi,15,263.16,2026-01-12
+T01057,Study Table,Furniture,Faridabad,3,8648.87,2026-09-08
+T01058,LED TV,Electronics,Hyderabad,1,36835.53,2026-06-30
+T01059,T-Shirt,Clothing,Kolkata,4,659.52,2026-09-14
+T01060,Smartphone,Electronics,Kolkata,3,23666.18,2026-01-16
+T01061,Study Table,Furniture,Bengaluru,1,8715.22,2026-07-21
+T01062,Headphones,Electronics,Faridabad,4,2510.36,2026-04-27
+T01063,Study Table,Furniture,Hyderabad,3,8374.95,2026-06-09
+T01064,Rice 5kg,Grocery,Chennai,18,416.86,2026-03-12
+T01065,,Electronics,Bengaluru,3,3320.66,2026-09-26
+T01066,Sandals,Footwear,Bengaluru,2,928.12,2026-10-17
+T01067,Jeans,Clothing,Bengaluru,2,1820.64,2026-03-02
+T01068,Jeans,Clothing,Faridabad,3,1881.75,2026-06-13
+T01069,Sandals,Footwear,Bengaluru,3,889.74,2026-05-21
+T01070,Office Chair,Furniture,Kolkata,1,6947.32,2026-01-14
+T01071,Water Purifier,Home Appliances,Chennai,3,14825.85,2026-04-29
+T01072,Laptop,Electronics,Bengaluru,3,50374.23,2026-09-02
+T01073,Tea 500g,Grocery,Bengaluru,20,258.38,2026-07-11
+T01074,Running Shoes,Footwear,Chennai,4,4178.03,2026-03-25
+T01075,Study Table,Furniture,Kolkata,1,8835.46,2026-01-08
+T01076,Sandals,Footwear,,2,943.63,2026-04-14
+T01077,Headphones,Electronics,Pune,2,2713.55,2026-08-13
+T01078,Jeans,Clothing,Faridabad,8,1939.53,2026-08-07
+T01079,Smartphone,Electronics,Delhi,4,22968.88,2026-07-21
+T01080,Tea 500g,Grocery,Chennai,4,257.48,2026-01-22
+T01081,Tea 500g,Grocery,Faridabad,18,254.57,2026-01-21
+T01082,Tea 500g,Grocery,Faridabad,2,243.87,2026-08-14
+T01083,T-Shirt,Clothing,Kolkata,5,595.36,2026-08-05
+T01084,Water Purifier,Home Appliances,Pune,1,15050.86,2026-03-14
+T01085,Rice 5kg,Grocery,Bengaluru,3,470.04,2026-02-27
+T01086,Microwave Oven,Home Appliances,Faridabad,3,11102.1,2026-07-21
+T01087,Jeans,Clothing,Chennai,8,1628.97,2026-08-21
+T01088,Rice 5kg,Grocery,Mumbai,3,427.51,2026-03-25
+T01089,Headphones,Electronics,Mumbai,1,2603.11,2026-07-05
+T01090,Tea 500g,Grocery,Bengaluru,13,271.8,2026-09-19
+T01091,Running Shoes,Footwear,Hyderabad,5,4099.71,2026-03-29
+T01092,Microwave Oven,Home Appliances,Bengaluru,3,11797.88,2026-03-25
+T01093,LED TV,Electronics,Pune,1,37388.82,2026-06-08
+T01094,T-Shirt,Clothing,Chennai,3,554.11,2026-03-09
+T01095,Laptop,Electronics,Pune,3,49634.29,2026-09-12
+T01096,Mixer Grinder,Home Appliances,Chennai,1,3882.07,2026-09-10
+T01097,Office Chair,Furniture,Faridabad,3,7739.21,2026-08-21
+T01098,Rice 5kg,Grocery,Chennai,3,459.11,2026-01-04
+T01099,Mixer Grinder,Home Appliances,Chennai,2,3891.02,2026-10-13
+T01100,Smartphone,Electronics,Delhi,2,20452.33,2026-06-28
+T01101,Bluetooth Speaker,Electronics,Hyderabad,1,3306.88,2026-06-02
+T01102,Headphones,Electronics,Bengaluru,1,2304.44,2026-04-02
+T01103,T-Shirt,Clothing,Hyderabad,3,655.96,2026-10-24
+T01104,Smartphone,Electronics,Hyderabad,1,23181.45,2026-06-15
+T01105,Running Shoes,Footwear,Mumbai,1,4417.09,2026-10-09
+T01106,T-Shirt,Clothing,Hyderabad,8,556.15,2026-05-21
+T01107,Tea 500g,Grocery,Delhi,14,261.28,2026-04-18
+T01108,Smart Watch,Electronics,Faridabad,1,6478.76,2026-05-28
+T01109,Water Purifier,Home Appliances,Hyderabad,2,13803.01,2026-10-22
+T01110,Bluetooth Speaker,Electronics,Pune,4,3212.61,2026-09-12
+T01111,LED TV,Electronics,Delhi,2,39585.26,2026-04-10
+T01112,Smart Watch,Electronics,Chennai,1,6454.35,2026-03-02
+T01113,Water Purifier,Home Appliances,Hyderabad,2,14250.72,2026-06-20
+T01114,Mixer Grinder,Home Appliances,Kolkata,3,3581.38,2026-04-14
+T01115,Bookshelf,Furniture,Hyderabad,1,5288.55,2026-09-17
+T01116,Laptop,Electronics,Faridabad,1,57044.19,2026-06-24
+T01117,Microwave Oven,Home Appliances,Chennai,3,12012.25,2026-03-31
+T01118,Jeans,Clothing,Pune,6,1952.02,2026-09-03
+T01119,Smartphone,Electronics,Hyderabad,2,21918.58,2026-08-24
+T01120,Rice 5kg,Grocery,Kolkata,14,488.5,2026-01-29
+T01121,Microwave Oven,Home Appliances,Delhi,3,11392.03,2026-10-12
+T01122,Office Chair,Furniture,Mumbai,3,7778.24,2026-13-45
+T01123,Bluetooth Speaker,Electronics,Faridabad,3,3418.07,2026-06-23
+T01124,Mixer Grinder,Home Appliances,Bengaluru,1,3853.95,2026-07-19
+T01125,Water Purifier,Home Appliances,Hyderabad,1,15557.32,2026-06-07
+T01126,Smartphone,Electronics,Chennai,3,21621.03,2026-09-12
+T01127,Jacket,Clothing,Chennai,8,3730.62,2026-06-04
+T01128,Tea 500g,Grocery,Delhi,10,243.1,2026-07-11
+T01129,Office Chair,Furniture,Pune,1,7415.66,2026-01-13
+T01130,Tea 500g,Grocery,Kolkata,5,243.89,2026-09-05
+T01131,Jeans,Clothing,Bengaluru,3,1897.01,2026-02-20
+T01132,Office Chair,Furniture,Mumbai,3,6804.83,2026-07-18
+T01133,Laptop,Electronics,Hyderabad,3,59755.71,2026-02-14
+T01134,Rice 5kg,Grocery,Delhi,2,414.28,2026-06-09
+T01135,Microwave Oven,Home Appliances,Hyderabad,2,11305.47,2026-04-18
+T01136,Office Chair,Furniture,Hyderabad,1,7179.85,2026-09-30
+T01137,Rice 5kg,Grocery,Kolkata,4,429.54,2026-03-22
+T01138,Smart Watch,Electronics,Mumbai,1,7095.79,2026-10-14
+T01139,Office Chair,Furniture,Kolkata,3,7275.48,2026-06-13
+T01140,Bluetooth Speaker,Electronics,Mumbai,3,3247.41,2026-03-29
+T01141,T-Shirt,Clothing,Bengaluru,6,604.87,2026-01-26
+T01142,Laptop,Electronics,Mumbai,4,59436.22,2026-01-26
+T01143,Running Shoes,Footwear,Bengaluru,1,3852.34,2026-07-20
+T01144,Water Purifier,Home Appliances,Hyderabad,3,14875.47,2026-08-17
+T01145,T-Shirt,Clothing,Mumbai,6,638.09,2026-10-01
+T01146,Rice 5kg,Grocery,Mumbai,19,416.86,2026-08-28
+T01147,Rice 5kg,Grocery,Pune,10,466.6,2026-08-27
+T01148,Study Table,Furniture,Hyderabad,1,8358.7,2026-05-13
+T01149,Running Shoes,Footwear,Hyderabad,2,4367.68,2026-06-19
+T01150,Rice 5kg,Grocery,Mumbai,16,407.72,2026-09-01
+T01151,Jacket,Clothing,Kolkata,8,3472.87,2026-03-29
+T01152,Jacket,Clothing,Mumbai,3,3505.56,2026-07-27
+T01153,Jeans,Clothing,Pune,2,1905.28,2026-09-30
+T01154,Running Shoes,Footwear,Bengaluru,5,4127.29,2026-05-05
+T01155,Cooking Oil 1L,Grocery,Faridabad,13,164.38,2026-04-17
+T01156,Sandals,Footwear,Chennai,5,951.72,2026-10-06
+T01157,LED TV,Electronics,Pune,1,39819.19,2026-10-21
+T01158,Smart Watch,Electronics,Pune,4,6272.99,2026-02-19
+T01159,LED TV,Electronics,Mumbai,3,41464.71,2026-02-05
+T01160,Water Purifier,Home Appliances,Mumbai,2,13999.48,2026-02-01
+T01161,Office Chair,Furniture,Bengaluru,1,8080.89,2026-01-01
+T01162,Bluetooth Speaker,Electronics,Pune,4,3220.0,2026-07-19
+T01163,Office Chair,Furniture,Kolkata,1,7772.28,2026-06-12
+T01164,Microwave Oven,Home Appliances,Hyderabad,3,10570.01,2026-08-11
+T01165,Headphones,Electronics,Faridabad,1,2555.75,2026-09-19
+T01166,Bluetooth Speaker,Electronics,Delhi,3,2919.94,2026-10-09
+T01167,Laptop,Electronics,Delhi,3,50706.68,2026-05-25
+T01168,Study Table,Furniture,Hyderabad,2,9364.0,2026-07-21
+T01169,Running Shoes,Footwear,Chennai,4,4100.51,2026-10-07
+T01170,LED TV,Electronics,Faridabad,4,35256.92,2026-10-12
+T01171,Jacket,Clothing,Bengaluru,7,3257.99,2026-03-06
+T01172,Laptop,Electronics,Pune,1,56632.28,2026-03-15
+T01173,Sandals,Footwear,Pune,2,825.24,2026-08-01
+T01174,Water Purifier,Home Appliances,Faridabad,2,14857.42,2026-08-21
+T01175,Mixer Grinder,Home Appliances,Bengaluru,2,3712.38,2026-04-26
+T01176,Sandals,Footwear,Chennai,5,811.34,2026-09-13
+T01177,Tea 500g,Grocery,Hyderabad,9,255.36,2026-10-07
+T01178,Smartphone,Electronics,Mumbai,1,22299.86,2026-07-08
+T01179,Microwave Oven,Home Appliances,Bengaluru,2,12015.82,2026-02-10
+T01180,Tea 500g,Grocery,Mumbai,9,258.18,2026-02-10
+T01181,Study Table,Furniture,Kolkata,2,9235.19,2026-02-09
+T01182,Water Purifier,Home Appliances,Delhi,1,15670.4,2026-10-01
+T01183,Cooking Oil 1L,Grocery,Hyderabad,15,180.46,2026-08-29
+T01184,Sandals,Footwear,Kolkata,3,982.9,2026-05-31
+T01185,LED TV,Electronics,Kolkata,1,39482.39,2026-06-05
+T01186,Smartphone,Electronics,Delhi,4,22343.82,2026-10-21
+T01187,T-Shirt,Clothing,Bengaluru,1,574.42,2026-02-12
+T01188,Tea 500g,Grocery,Kolkata,3,278.28,2026-05-23
+T01189,Bluetooth Speaker,Electronics,Delhi,3,3056.14,2026-05-12
+T01190,Smart Watch,Electronics,Pune,2,7033.17,2026-03-19
+T01191,Jacket,Clothing,Pune,3,3332.88,2026-05-01
+T01192,LED TV,Electronics,Bengaluru,1,36805.64,2026-02-13
+T01193,Water Purifier,Home Appliances,Faridabad,1,15479.08,2026-07-31
+T01194,Study Table,Furniture,Chennai,3,8892.33,2026-03-27
+T01195,Microwave Oven,Home Appliances,Kolkata,3,11752.03,2026-01-28
+T01196,Smart Watch,Electronics,Pune,1,6067.88,2026-07-24
+T01197,T-Shirt,Clothing,Chennai,,629.54,2026-09-30
+T01198,Running Shoes,Footwear,Faridabad,4,4178.66,2026-03-16
+T01199,Laptop,Electronics,Faridabad,3,59699.45,2026-08-18
+T01200,Jeans,Clothing,Hyderabad,1,1655.05,2026-09-30

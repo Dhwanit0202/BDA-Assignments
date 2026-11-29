@@ -1,0 +1,356 @@
+
+==============================================================================
+TASK 3a: SCHEMA AND STRUCTURE
+==============================================================================
+root
+ |-- TransactionID: string (nullable = true)
+ |-- ProductName: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- StoreLocation: string (nullable = true)
+ |-- QuantitySold: integer (nullable = true)
+ |-- UnitPrice: double (nullable = true)
+ |-- TransactionDate: string (nullable = true)
+
+Rows: 1200   Columns: 7
+Partitions: 1
++-------------+-----------------+---------------+-------------+------------+---------+---------------+
+|TransactionID|ProductName      |Category       |StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------------+---------------+-------------+------------+---------+---------------+
+|T00001       |Smart Watch      |Electronics    |Chennai      |1           |6814.02  |2026-05-06     |
+|T00002       |Bluetooth Speaker|Electronics    |Mumbai       |1           |3313.09  |2026-10-07     |
+|T00003       |Microwave Oven   |Home Appliances|Chennai      |2           |9969.92  |2026-02-17     |
+|T00004       |Study Table      |Furniture      |Chennai      |3           |9183.63  |2026-10-15     |
+|T00005       |Mixer Grinder    |Home Appliances|Kolkata      |2           |3587.53  |2026-10-29     |
+|T00006       |Laptop           |Electronics    |Kolkata      |2           |57179.53 |2026-06-24     |
+|T00007       |Bluetooth Speaker|Electronics    |Mumbai       |2           |3492.62  |2026-06-22     |
+|T00008       |Headphones       |Electronics    |Kolkata      |4           |2298.36  |2026-06-26     |
+|T00009       |Smartphone       |Electronics    |Mumbai       |4           |22159.4  |2026-07-13     |
+|T00010       |Mixer Grinder    |Home Appliances|Chennai      |2           |4050.35  |2026-07-05     |
++-------------+-----------------+---------------+-------------+------------+---------+---------------+
+only showing top 10 rows
+Summary statistics:
++-------+------------------+------------------+
+|summary|      QuantitySold|         UnitPrice|
++-------+------------------+------------------+
+|  count|              1194|              1194|
+|   mean|3.9472361809045227| 9119.312311557784|
+| stddev|3.9641811898273795|13324.448898857136|
+|    min|                -3|            162.17|
+|    max|                20|          60190.77|
++-------+------------------+------------------+
+
+
+==============================================================================
+TASK 3b: MISSING / INVALID VALUES
+==============================================================================
+Null / empty count per column:
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|0            |6          |0       |6            |6           |6        |0              |
++-------------+-----------+--------+-------------+------------+---------+---------------+
+
+Invalid values:
++-------------------+----------------+-----------+------------+
+|NonPositiveQuantity|NonPositivePrice|InvalidDate|DuplicateIDs|
++-------------------+----------------+-----------+------------+
+|6                  |0               |6          |0           |
++-------------------+----------------+-----------+------------+
+
+Rows with at least one problem: 36  (sample below)
++-------------+--------------+---------------+-------------+------------+---------+---------------+
+|TransactionID|ProductName   |Category       |StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+--------------+---------------+-------------+------------+---------+---------------+
+|T00018       |NULL          |Furniture      |Bengaluru    |3           |7498.85  |2026-08-23     |
+|T00022       |Smart Watch   |Electronics    |NULL         |2           |6665.68  |2026-08-05     |
+|T00025       |Jeans         |Clothing       |Pune         |-3          |1725.66  |2026-03-22     |
+|T00049       |Sandals       |Footwear       |Bengaluru    |-1          |929.14   |2026-09-07     |
+|T00070       |Jacket        |Clothing       |Chennai      |NULL        |3779.25  |2026-04-18     |
+|T00117       |Jacket        |Clothing       |Delhi        |4           |3605.1   |2026-13-45     |
+|T00140       |T-Shirt       |Clothing       |Hyderabad    |NULL        |567.66   |2026-04-09     |
+|T00189       |Water Purifier|Home Appliances|Hyderabad    |3           |NULL     |2026-02-11     |
+|T00201       |Running Shoes |Footwear       |Hyderabad    |4           |3869.59  |2026-13-45     |
+|T00202       |Microwave Oven|Home Appliances|NULL         |2           |12083.92 |2026-06-01     |
+|T00213       |NULL          |Furniture      |Kolkata      |3           |5085.95  |2026-07-08     |
+|T00369       |Tea 500g      |Grocery        |Pune         |-1          |259.94   |2026-06-07     |
++-------------+--------------+---------------+-------------+------------+---------+---------------+
+only showing top 12 rows
+Clean rows kept: 1176 of 1200
+
+==============================================================================
+TASK 3c: TOTAL SALES AMOUNT PER TRANSACTION
+==============================================================================
++-------------+-----------------+------------+---------+-----------+
+|TransactionID|ProductName      |QuantitySold|UnitPrice|TotalAmount|
++-------------+-----------------+------------+---------+-----------+
+|T00001       |Smart Watch      |1           |6814.02  |6814.02    |
+|T00002       |Bluetooth Speaker|1           |3313.09  |3313.09    |
+|T00003       |Microwave Oven   |2           |9969.92  |19939.84   |
+|T00004       |Study Table      |3           |9183.63  |27550.89   |
+|T00005       |Mixer Grinder    |2           |3587.53  |7175.06    |
+|T00006       |Laptop           |2           |57179.53 |114359.06  |
+|T00007       |Bluetooth Speaker|2           |3492.62  |6985.24    |
+|T00008       |Headphones       |4           |2298.36  |9193.44    |
+|T00009       |Smartphone       |4           |22159.4  |88637.6    |
+|T00010       |Mixer Grinder    |2           |4050.35  |8100.7     |
++-------------+-----------------+------------+---------+-----------+
+only showing top 10 rows
+
+==============================================================================
+TASK 3d: TOTAL REVENUE BY CATEGORY
+==============================================================================
++---------------+------------+------------+---------+
+|Category       |TotalRevenue|Transactions|UnitsSold|
++---------------+------------+------------+---------+
+|Electronics    |17691395.60 |367         |905      |
+|Home Appliances|3685581.25  |188         |384      |
+|Furniture      |2350583.49  |156         |323      |
+|Clothing       |1497767.88  |167         |748      |
+|Footwear       |868075.13   |113         |342      |
+|Grocery        |622375.58   |185         |1974     |
++---------------+------------+------------+---------+
+
+
+==============================================================================
+TASK 3e: TOP 5 BEST-SELLING PRODUCTS (by quantity)
+==============================================================================
++--------------+--------+---------+---------+
+|ProductName   |Category|UnitsSold|Revenue  |
++--------------+--------+---------+---------+
+|Rice 5kg      |Grocery |769      |350090.70|
+|Tea 500g      |Grocery |694      |180516.98|
+|Cooking Oil 1L|Grocery |511      |91767.90 |
+|Jacket        |Clothing|274      |947547.87|
+|T-Shirt       |Clothing|255      |153656.14|
++--------------+--------+---------+---------+
+
+Top 5 products by revenue (most profitable lines):
++--------------+----------+
+|ProductName   |Revenue   |
++--------------+----------+
+|Laptop        |6674241.70|
+|LED TV        |5707256.09|
+|Smartphone    |3383375.02|
+|Microwave Oven|1637801.66|
+|Water Purifier|1559957.60|
++--------------+----------+
+
+
+==============================================================================
+TASK 3f: LOCATION-WISE REVENUE
+==============================================================================
++-------------+------------+------------+---------+
+|StoreLocation|TotalRevenue|Transactions|AvgTicket|
++-------------+------------+------------+---------+
+|Hyderabad    |3893288.27  |163         |23885.2  |
+|Mumbai       |3823368.86  |136         |28113.01 |
+|Faridabad    |3803267.79  |151         |25187.2  |
+|Delhi        |3304029.16  |130         |25415.61 |
+|Chennai      |3244042.48  |159         |20402.78 |
+|Kolkata      |3226233.62  |143         |22561.07 |
+|Pune         |2700822.04  |141         |19154.77 |
+|Bengaluru    |2646720.22  |147         |18004.9  |
+|Unknown      |74006.49    |6           |12334.41 |
++-------------+------------+------------+---------+
+
+
+==============================================================================
+TASK 3g: TRANSACTIONS WITH TOTAL AMOUNT > Rs 10,000
+==============================================================================
+Count: 581 transactions
++-------------+-----------+-------------+------------+---------+-----------+
+|TransactionID|ProductName|StoreLocation|QuantitySold|UnitPrice|TotalAmount|
++-------------+-----------+-------------+------------+---------+-----------+
+|T01142       |Laptop     |Mumbai       |4           |59436.22 |237744.88  |
+|T00614       |Laptop     |Mumbai       |4           |58839.07 |235356.28  |
+|T00126       |Laptop     |Faridabad    |4           |58545.64 |234182.56  |
+|T00389       |Laptop     |Faridabad    |4           |52950.62 |211802.48  |
+|T00048       |Laptop     |Kolkata      |4           |52417.23 |209668.92  |
+|T00470       |Laptop     |Mumbai       |4           |51012.41 |204049.64  |
+|T00711       |Laptop     |Chennai      |4           |50046.16 |200184.64  |
+|T00026       |Laptop     |Mumbai       |3           |60190.77 |180572.31  |
+|T01133       |Laptop     |Hyderabad    |3           |59755.71 |179267.13  |
+|T01199       |Laptop     |Faridabad    |3           |59699.45 |179098.35  |
++-------------+-----------+-------------+------------+---------+-----------+
+only showing top 10 rows
+
+==============================================================================
+TASK 4: GROUP + AGG + SORT + FILTER (category x location, revenue > Rs 5 lakh)
+==============================================================================
++---------------+-------------+----------+-----------+
+|Category       |StoreLocation|Revenue   |LargestSale|
++---------------+-------------+----------+-----------+
+|Electronics    |Mumbai       |2672814.94|237744.88  |
+|Electronics    |Faridabad    |2510263.25|234182.56  |
+|Electronics    |Delhi        |2466686.15|163888.92  |
+|Electronics    |Hyderabad    |2443185.98|179267.13  |
+|Electronics    |Kolkata      |2205784.98|209668.92  |
+|Electronics    |Chennai      |1957314.19|200184.64  |
+|Electronics    |Pune         |1781905.96|174357.09  |
+|Electronics    |Bengaluru    |1640108.79|160486.6   |
+|Home Appliances|Hyderabad    |666225.10 |47457.27   |
+|Home Appliances|Faridabad    |568524.12 |47783.04   |
+|Home Appliances|Chennai      |522747.97 |45268.59   |
++---------------+-------------+----------+-----------+
+
+Monthly revenue trend:
++-------+----------+
+|Month  |Revenue   |
++-------+----------+
+|2026-01|2806695.89|
+|2026-02|3212041.03|
+|2026-03|2436326.99|
+|2026-04|2373169.92|
+|2026-05|2028520.15|
+|2026-06|3371800.17|
+|2026-07|1920352.36|
+|2026-08|2742512.68|
+|2026-09|2388156.38|
+|2026-10|3347414.13|
++-------+----------+
+
+Same question in Spark SQL (category revenue):
++---------------+-----------+
+|Category       |Revenue    |
++---------------+-----------+
+|Electronics    |17691395.60|
+|Home Appliances|3685581.25 |
+|Furniture      |2350583.49 |
+|Clothing       |1497767.88 |
+|Footwear       |868075.13  |
+|Grocery        |622375.58  |
++---------------+-----------+
+
+
+==============================================================================
+TASK 5: RDD vs DATAFRAME (revenue per category)
+==============================================================================
+Category               RDD revenue   DataFrame revenue
+Electronics          17,691,395.60       17,691,395.60
+Home Appliances       3,685,581.25        3,685,581.25
+Furniture             2,350,583.49        2,350,583.49
+Clothing              1,497,767.88        1,497,767.88
+Footwear                868,075.13          868,075.13
+Grocery                 622,375.58          622,375.58
+
+RDD API time      : 1.473 s  (Python lambdas, rows pickled to Python workers)
+DataFrame API time: 0.314 s  (Catalyst-optimised, runs in the JVM / Tungsten)
+Results match: True
+
+==============================================================================
+TASK 7: LAZY EVALUATION
+==============================================================================
+Building 5 transformations took 0.0315 s -> no Spark job yet (check the Jobs tab: nothing new appears)
++-------------+----------+
+|StoreLocation|   Revenue|
++-------------+----------+
+|       Mumbai|2574654.51|
+|    Faridabad|2458369.33|
+|    Hyderabad|2366893.62|
+|        Delhi|2354691.80|
+|      Kolkata|2143489.55|
+|      Chennai|1840281.69|
+|         Pune|1705692.84|
+|    Bengaluru|1554558.87|
+|         NULL|  13331.36|
++-------------+----------+
+
+show() (an action) took 0.123 s -> a job was triggered now
+
+==============================================================================
+TASK 6/7: EXECUTION PLAN (explain extended) - Catalyst optimisation
+==============================================================================
+== Parsed Logical Plan ==
+'Aggregate ['StoreLocation], ['StoreLocation, cast('sum('TotalAmount) as decimal(18,2)) AS Revenue#2694]
++- Filter (TotalAmount#2693 > cast(10000 as double))
+   +- Project [StoreLocation#2688, TotalAmount#2693]
+      +- Filter (Category#2687 = Electronics)
+         +- Project [TransactionID#2685, ProductName#2686, Category#2687, StoreLocation#2688, QuantitySold#2689, UnitPrice#2690, TransactionDate#2691, (cast(QuantitySold#2689 as double) * UnitPrice#2690) AS TotalAmount#2693]
+            +- Relation [TransactionID#2685,ProductName#2686,Category#2687,StoreLocation#2688,QuantitySold#2689,UnitPrice#2690,TransactionDate#2691] csv
+
+== Analyzed Logical Plan ==
+StoreLocation: string, Revenue: decimal(18,2)
+Aggregate [StoreLocation#2688], [StoreLocation#2688, cast(sum(TotalAmount#2693) as decimal(18,2)) AS Revenue#2694]
++- Filter (TotalAmount#2693 > cast(10000 as double))
+   +- Project [StoreLocation#2688, TotalAmount#2693]
+      +- Filter (Category#2687 = Electronics)
+         +- Project [TransactionID#2685, ProductName#2686, Category#2687, StoreLocation#2688, QuantitySold#2689, UnitPrice#2690, TransactionDate#2691, (cast(QuantitySold#2689 as double) * UnitPrice#2690) AS TotalAmount#2693]
+            +- Relation [TransactionID#2685,ProductName#2686,Category#2687,StoreLocation#2688,QuantitySold#2689,UnitPrice#2690,TransactionDate#2691] csv
+
+== Optimized Logical Plan ==
+Aggregate [StoreLocation#2688], [StoreLocation#2688, cast(sum(TotalAmount#2693) as decimal(18,2)) AS Revenue#2694]
++- Project [StoreLocation#2688, (cast(QuantitySold#2689 as double) * UnitPrice#2690) AS TotalAmount#2693]
+   +- Filter (((isnotnull(Category#2687) AND isnotnull(QuantitySold#2689)) AND isnotnull(UnitPrice#2690)) AND ((Category#2687 = Electronics) AND ((cast(QuantitySold#2689 as double) * UnitPrice#2690) > 10000.0)))
+      +- Relation [TransactionID#2685,ProductName#2686,Category#2687,StoreLocation#2688,QuantitySold#2689,UnitPrice#2690,TransactionDate#2691] csv
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[StoreLocation#2688], functions=[sum(TotalAmount#2693)], output=[StoreLocation#2688, Revenue#2694])
+   +- Exchange hashpartitioning(StoreLocation#2688, 8), ENSURE_REQUIREMENTS, [plan_id=1208]
+      +- HashAggregate(keys=[StoreLocation#2688], functions=[partial_sum(TotalAmount#2693)], output=[StoreLocation#2688, sum#2701])
+         +- Project [StoreLocation#2688, (cast(QuantitySold#2689 as double) * UnitPrice#2690) AS TotalAmount#2693]
+            +- Filter ((((isnotnull(Category#2687) AND isnotnull(QuantitySold#2689)) AND isnotnull(UnitPrice#2690)) AND (Category#2687 = Electronics)) AND ((cast(QuantitySold#2689 as double) * UnitPrice#2690) > 10000.0))
+               +- FileScan csv [Category#2687,StoreLocation#2688,QuantitySold#2689,UnitPrice#2690] Batched: false, DataFilters: [isnotnull(Category#2687), isnotnull(QuantitySold#2689), isnotnull(UnitPrice#2690), (Category#268..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/home/claude/BDA-Assignments/Assignment2_DataFrame/data/sales_dat..., PartitionFilters: [], PushedFilters: [IsNotNull(Category), IsNotNull(QuantitySold), IsNotNull(UnitPrice), EqualTo(Category,Electronics)], ReadSchema: struct<Category:string,StoreLocation:string,QuantitySold:int,UnitPrice:double>
+
+
+What Catalyst did (compare 'Analyzed' vs 'Optimized' plans above):
+  * Filter combining   : the two separate .filter() calls became ONE Filter node.
+  * Predicate pushdown : Category = 'Electronics' (plus IsNotNull checks) is pushed into the
+                         FileScan (PushedFilters), so rows are discarded while reading.
+                         TotalAmount > 10000 is on a computed column, so it stays in Spark.
+  * Column pruning     : the FileScan ReadSchema has only 4 of the 7 columns;
+                         TransactionID, ProductName and TransactionDate are never read.
+  * Projection collapse: the withColumn + select pair became a single Project.
+  * Two-phase aggregate: partial_sum before the Exchange (shuffle), final sum after it,
+                         so far less data crosses the network.
+  * AdaptiveSparkPlan  : AQE can re-optimise at runtime (e.g. coalesce shuffle partitions).
+
+Formatted physical plan:
+== Physical Plan ==
+AdaptiveSparkPlan (7)
++- HashAggregate (6)
+   +- Exchange (5)
+      +- HashAggregate (4)
+         +- Project (3)
+            +- Filter (2)
+               +- Scan csv  (1)
+
+
+(1) Scan csv 
+Output [4]: [Category#2687, StoreLocation#2688, QuantitySold#2689, UnitPrice#2690]
+Batched: false
+Location: InMemoryFileIndex [file:/home/claude/BDA-Assignments/Assignment2_DataFrame/data/sales_data.csv]
+PushedFilters: [IsNotNull(Category), IsNotNull(QuantitySold), IsNotNull(UnitPrice), EqualTo(Category,Electronics)]
+ReadSchema: struct<Category:string,StoreLocation:string,QuantitySold:int,UnitPrice:double>
+
+(2) Filter
+Input [4]: [Category#2687, StoreLocation#2688, QuantitySold#2689, UnitPrice#2690]
+Condition : ((((isnotnull(Category#2687) AND isnotnull(QuantitySold#2689)) AND isnotnull(UnitPrice#2690)) AND (Category#2687 = Electronics)) AND ((cast(QuantitySold#2689 as double) * UnitPrice#2690) > 10000.0))
+
+(3) Project
+Output [2]: [StoreLocation#2688, (cast(QuantitySold#2689 as double) * UnitPrice#2690) AS TotalAmount#2693]
+Input [4]: [Category#2687, StoreLocation#2688, QuantitySold#2689, UnitPrice#2690]
+
+(4) HashAggregate
+Input [2]: [StoreLocation#2688, TotalAmount#2693]
+Keys [1]: [StoreLocation#2688]
+Functions [1]: [partial_sum(TotalAmount#2693)]
+Aggregate Attributes [1]: [sum#2700]
+Results [2]: [StoreLocation#2688, sum#2701]
+
+(5) Exchange
+Input [2]: [StoreLocation#2688, sum#2701]
+Arguments: hashpartitioning(StoreLocation#2688, 8), ENSURE_REQUIREMENTS, [plan_id=1208]
+
+(6) HashAggregate
+Input [2]: [StoreLocation#2688, sum#2701]
+Keys [1]: [StoreLocation#2688]
+Functions [1]: [sum(TotalAmount#2693)]
+Aggregate Attributes [1]: [sum(TotalAmount#2693)#2697]
+Results [2]: [StoreLocation#2688, cast(sum(TotalAmount#2693)#2697 as decimal(18,2)) AS Revenue#2694]
+
+(7) AdaptiveSparkPlan
+Output [2]: [StoreLocation#2688, Revenue#2694]
+Arguments: isFinalPlan=false
+
+

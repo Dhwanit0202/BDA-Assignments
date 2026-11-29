@@ -1,0 +1,7 @@
+PatientID,Pregnancies,Glucose,BloodPressure,SkinThickness,Insulin,BMI,DiabetesPedigreeFunction,Age,P(diabetes),Prediction
+P-001,1,89.0,66.0,23.0,94.0,28.1,0.167,21,0.048,Non-diabetic
+P-002,8,183.0,64.0,,,23.3,0.672,32,0.733,Diabetic
+P-003,0,137.0,40.0,35.0,168.0,43.1,2.288,33,0.876,Diabetic
+P-004,3,110.0,76.0,20.0,100.0,25.5,0.3,25,0.102,Non-diabetic
+P-005,10,168.0,74.0,,,38.0,0.537,34,0.868,Diabetic
+P-006,2,120.0,70.0,30.0,135.0,34.5,0.45,45,0.329,Non-diabetic

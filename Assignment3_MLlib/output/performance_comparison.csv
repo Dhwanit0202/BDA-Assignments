@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,WeightedF1,AUC,CV5_F1
+Logistic Regression,0.7967,0.7812,0.5814,0.6667,0.7884,0.8640,0.6269
+Decision Tree,0.8049,0.6939,0.7907,0.7391,0.8074,0.8265,0.6041
+Random Forest,0.7805,0.7500,0.5581,0.6400,0.7715,0.8506,0.6226
